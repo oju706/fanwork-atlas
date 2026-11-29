@@ -1,9 +1,9 @@
 {
-  "version": "2026.11.29-v2.22",
-  "packFile": "fanwork_v2_v22.json.gz",
-  "packSizeBytes": 9003163,
-  "updatedAt": "2026-11-29T12:07:40Z",
-  "count": 107127,
+  "version": "2026.11.30-v2.5",
+  "packFile": "fanwork_v2_v25.json.gz",
+  "packSizeBytes": 9057079,
+  "updatedAt": "2026-11-29T17:09:57Z",
+  "count": 107120,
   "works": 6366,
   "outfitsCount": 1475,
   "patches": []
