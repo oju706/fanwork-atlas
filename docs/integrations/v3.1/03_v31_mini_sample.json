@@ -1,0 +1,541 @@
+{
+  "_note": "Real trimmed sample extracted from fanwork_v2_v31.json.gz for GPT schema reference",
+  "manifest": {
+    "version": "2026.11.30-v3.1",
+    "packFile": "fanwork_v2_v31.json.gz",
+    "packSizeBytes": 10361211,
+    "updatedAt": "2026-11-30T02:29:53Z",
+    "count": 117393,
+    "works": 6772,
+    "outfitsCount": 6521,
+    "taxonomyWorks": 83,
+    "patches": []
+  },
+  "pack_sample": {
+    "schemaVersion": 2,
+    "idRule": "ctag::name",
+    "version": "2026.11.30-v3.1",
+    "updatedAt": "2026-11-30T02:29:53Z",
+    "count": 117393,
+    "volumes": [
+      "01_专卷_碧蓝航线_1878人",
+      "02_专卷_宝可梦全系列_1540人",
+      "03_专卷_Fate型月全系列_1508人",
+      "04_专卷_数码宝贝全系列_1463人",
+      "05_专卷_御城ProjectRE_1374人",
+      "06_专卷_明日方舟全系含终末地_1319人",
+      "07_专卷_千年战争艾吉斯_1259人",
+      "08_专卷_怪物弹珠_1088人",
+      "09_专卷_智龙迷城_1071人",
+      "10_专卷_美少女花骑士_1061人",
+      "11_专卷_游戏王全系列_1042人",
+      "12_专卷_赛马娘_844人",
+      "13_专卷_高达全系列_741人",
+      "14_专卷_米哈游全系_737人",
+      "15_专卷_蔚蓝档案_716人",
+      "16_二游偶像_1996-2013年_1421人",
+      "17_二游偶像_2014-2016年_1652人",
+      "18_二游偶像_2016-2019年_1825人",
+      "19_二游偶像_2019-2022年_1518人",
+      "20_二游偶像_2022-2025年_1820人",
+      "21_主机PC单机_1974-1992年_1849人",
+      "22_主机PC单机_1992-2001年_1521人",
+      "23_主机PC单机_2001-2007年_1846人",
+      "24_主机PC单机_2007-2015年_1799人",
+      "25_主机PC单机_2015-2024年_1771人",
+      "26_主机PC单机_2024-2025年_211人",
+      "27_主机PC单机_其他年代_A-S_1845人",
+      "28_主机PC单机_其他年代_S-Z_788人",
+      "29_视觉小说_1997-2023年_1271人",
+      "30_视觉小说_其他年代_4-Z_1146人",
+      "31_特摄怪兽_1954-2005年_1414人",
+      "32_虚拟主播_2017-2021年_556人",
+      "33_欧美动画影视_1937-2023年_1637人",
+      "34_日漫轻改_1952-1997年_1712人",
+      "35_日漫轻改_1997-2003年_1810人",
+      "36_日漫轻改_2003-2010年_1837人",
+      "37_日漫轻改_2010-2014年_1846人",
+      "38_日漫轻改_2014-2024年_1809人",
+      "39_日漫轻改_其他年代_.-B_1849人",
+      "40_日漫轻改_其他年代_B-C_1846人",
+      "41_日漫轻改_其他年代_C-F_1849人",
+      "42_日漫轻改_其他年代_F-H_1849人",
+      "43_日漫轻改_其他年代_H-K_1846人",
+      "44_日漫轻改_其他年代_K-K_1846人",
+      "45_日漫轻改_其他年代_K-M_1849人",
+      "46_日漫轻改_其他年代_M-O_1849人",
+      "47_日漫轻改_其他年代_O-R_1849人",
+      "48_日漫轻改_其他年代_R-S_1847人",
+      "49_日漫轻改_其他年代_S-T_1850人",
+      "50_日漫轻改_其他年代_T-W_1832人",
+      "51_日漫轻改_其他年代_W-Z_1228人",
+      "52_专卷_第十一卷终极扩充_30183人",
+      "53_专卷_第十二卷Gal黄油与二游补完_2138人",
+      "54_专卷_第十三卷新番二游与皮肤补完_1168人",
+      "v2.16 2025-2026热门新作与服装扩充",
+      "v2.17 现实穿搭与多题材缺漏扩充",
+      "v3.0全球一万五扩充卷"
+    ],
+    "records": [
+      [
+        "企业",
+        [
+          "企业",
+          "企业号"
+        ],
+        [
+          "碧蓝航线",
+          "碧蓝"
+        ],
+        "企业，角色的tag是enterprise_(azur_lane)，作品名是azur_lane。\n角色的外貌tag是very_long_hair, white_hair, grey_hair, blue_eyes。\n角色的身材tag是large_breasts。\n原作的服装tag是white_peaked_cap, sleeveless_shirt, white_shirt, necktie, black_skirt, pleated_skirt, black_thighhighs, knee_boots, long_coat, coat_on_shoulders。\n角色性别：女。",
+        0,
+        0
+      ],
+      [
+        "芙宁娜（黑芙）",
+        [
+          "芙宁娜",
+          "黑芙"
+        ],
+        [
+          "原神",
+          "提瓦特",
+          "白发蓝瞳",
+          "白发",
+          "蓝瞳",
+          "呆毛",
+          "短发"
+        ],
+        "芙宁娜（黑芙），角色的tag是furina_(genshin_impact)，作品名是genshin_impact。 荒性黑芙形态。\n角色的外貌tag是white_hair, blue_streaks, short_hair, bob_cut, ahoge, heterochromia, blue_eyes, symbol-shaped_pupils。\n角色的身材tag是petite, flat_chest。\n原作的服装tag是top_hat, blue_jacket, dark_blue_vest, jabot, blue_bow, mismatched_gloves, black_shorts, thigh_strap, ankle_ruffles, heeled_shoes。\n角色性别：女。",
+        0,
+        13
+      ],
+      [
+        "流萤",
+        [
+          "流萤"
+        ],
+        [
+          "崩坏星穹铁道",
+          "星铁",
+          "黑发红瞳",
+          "黑发",
+          "红瞳",
+          "长发"
+        ],
+        "流萤，角色的tag是firefly_(honkai:_star_rail)，作品名是honkai:_star_rail。\n角色的外貌tag是grey_hair, light_blue_gradient_hair, long_hair, multicolored_eyes。\n角色的身材tag是medium_breasts。\n原作的服装tag是white_dress, green_dress, orange_neckerchief, black_hairband, black_thighhighs, ankle_boots, gauntlet。\n角色性别：女。",
+        0,
+        13
+      ],
+      [
+        "舞台高松灯",
+        [
+          "舞台高松灯",
+          "演出服高松灯"
+        ],
+        [],
+        "舞台高松灯，角色的tag是takamatsu_tomori_(stage)，作品名是bang_dream!。\n角色的外貌tag是blue_grey_hair, messy_bob, earnest_eyes, heartfelt_expression\n角色的身材tag是petite, slender, pale_skin\n原作的服装tag是white_and_navy_mygo_band_coat, layered_skirt, boots\n角色性别：女。",
+        0,
+        16
+      ],
+      [
+        "高海千歌",
+        [
+          "高海千歌"
+        ],
+        [],
+        "高海千歌，角色的tag是takami_chika，作品名是love_live!_sunshine!!。\n角色的外貌tag是orange_hair, short_hair, side_braid, ahoge, red_eyes, clover_hair_ornament, hair_ribbon。\n角色的身材tag是medium_breasts。\n原作的服装tag是uranohoshi_school_uniform（舞台装：kimi_no_kokoro_wa_kagayaiteru_kai?, aozora_jumping_heart, water_blue_new_world）。\n角色性别：女。",
+        0,
+        16
+      ],
+      [
+        "碧琪公主",
+        [
+          "碧琪公主",
+          "碧姬公主",
+          "桃花公主"
+        ],
+        [],
+        "碧琪公主，角色的tag是princess_peach，作品名是super_mario_bros.。\n角色的外貌tag是blonde_hair, long_hair, blue_eyes, pointy_ears。\n角色的身材tag是tall, slender, medium_breasts。\n原作的服装tag是gold_crown, pink_dress, puffed_sleeves, long_dress, blue_gemstone, blue_earrings, white_gloves, elbow_gloves, pink_heels。\n角色性别：女。",
+        0,
+        20
+      ]
+    ],
+    "workMeta": {
+      "azur_lane": [
+        "game",
+        "二游 / 手游抽卡",
+        2017,
+        "碧蓝航线",
+        "cn",
+        ""
+      ],
+      "bang_dream!": [
+        "game",
+        "二游 / 手游抽卡",
+        2015,
+        "BanG Dream!",
+        "jp",
+        "bang_dream"
+      ],
+      "genshin_impact": [
+        "game",
+        "二游 / 手游抽卡",
+        2020,
+        "原神",
+        "cn",
+        ""
+      ],
+      "honkai:_star_rail": [
+        "game",
+        "二游 / 手游抽卡",
+        2023,
+        "崩坏：星穹铁道",
+        "cn",
+        "honkai::崩坏系列"
+      ],
+      "love_live!_sunshine!!": [
+        "acg",
+        "魔法少女 / 偶像音乐",
+        2015,
+        "Love Live! Sunshine!!",
+        "jp",
+        "lovelive"
+      ],
+      "super_mario_bros.": [
+        "game",
+        "主机 / PC 单机",
+        1985,
+        "超级马力欧兄弟",
+        "jp",
+        "mario::超级马力欧系列"
+      ]
+    },
+    "outfits": [
+      [
+        "花咲川女子学园校服（冬装）",
+        [
+          "花咲川校服",
+          "花咲川冬装校服",
+          "花咲川制服"
+        ],
+        [
+          "BanG Dream",
+          "邦邦",
+          "校服",
+          "制服"
+        ],
+        "服装「花咲川女子学园校服（冬装）」（出处：BanG Dream!），服装的tag是hanasakigawa_school_uniform。\n服装细节tag是hanasakigawa_school_uniform, school_uniform, white_shirt, sailor_collar, blue_neckerchief, grey_skirt, pleated_skirt, black_socks, loafers。\n注：此条目为独立服装区词条，可与任意角色搭配穿戴。",
+        0,
+        "bang_dream!",
+        "校服与学园制服",
+        "BanG Dream!"
+      ],
+      [
+        "花咲川女子学园校服（夏装）",
+        [
+          "花咲川夏装校服",
+          "花咲川夏季制服"
+        ],
+        [
+          "BanG Dream",
+          "邦邦",
+          "校服",
+          "制服"
+        ],
+        "服装「花咲川女子学园校服（夏装）」（出处：BanG Dream!），服装的tag是hanasakigawa_summer_uniform。\n服装细节tag是hanasakigawa_summer_uniform, school_uniform, summer_uniform, short_sleeves, white_sailor_shirt, blue_neckerchief, grey_pleated_skirt, white_socks, loafers。\n注：此条目为独立服装区词条，可与任意角色搭配穿戴。",
+        0,
+        "bang_dream!",
+        "校服与学园制服",
+        "BanG Dream!"
+      ],
+      [
+        "羽丘女子学园校服（冬装）",
+        [
+          "羽丘校服",
+          "羽丘冬装校服",
+          "羽丘制服"
+        ],
+        [
+          "BanG Dream",
+          "邦邦",
+          "校服",
+          "制服"
+        ],
+        "服装「羽丘女子学园校服（冬装）」（出处：BanG Dream!），服装的tag是haneoka_school_uniform。\n服装细节tag是haneoka_school_uniform, school_uniform, brown_blazer, white_shirt, red_ribbon, plaid_skirt, black_tights, loafers。\n注：此条目为独立服装区词条，可与任意角色搭配穿戴。",
+        0,
+        "bang_dream!",
+        "校服与学园制服",
+        "BanG Dream!"
+      ]
+    ],
+    "outfitsCount": 6521,
+    "workTaxonomy": {
+      "bang_dream!": {
+        "facets": [
+          {
+            "id": "band",
+            "name": "乐队",
+            "groups": {
+              "Poppin'Party": [
+                "toyama_kasumi",
+                "hanazono_tae",
+                "ushigome_rimi",
+                "yamabuki_saya",
+                "yamabuki_saaya",
+                "ichigaya_arisa"
+              ],
+              "Afterglow": [
+                "mitake_ran",
+                "aoba_moca",
+                "uehara_himari",
+                "udagawa_tomoe",
+                "hazawa_tsugumi"
+              ],
+              "Pastel*Palettes": [
+                "maruyama_aya",
+                "hikawa_hina",
+                "shirasagi_chisato",
+                "yamato_maya",
+                "wakamiya_eve"
+              ],
+              "Roselia": [
+                "minato_yukina",
+                "hikawa_sayo",
+                "imai_lisa",
+                "udagawa_ako",
+                "shirokane_rinko"
+              ],
+              "Hello, Happy World!": [
+                "tsurumaki_kokoro",
+                "seta_kaoru",
+                "kitazawa_hagumi",
+                "matsubara_kanon",
+                "okusawa_misaki",
+                "michelle"
+              ],
+              "Morfonica": [
+                "kurata_mashiro",
+                "kirigaya_toko",
+                "hiromachi_nanami",
+                "futaba_tsukushi",
+                "yashio_rui"
+              ],
+              "RAISE A SUILEN": [
+                "wakana_rei",
+                "asahi_rokka",
+                "sato_masuki",
+                "nyubara_reona",
+                "tamade_chiyu",
+                "layer",
+                "lock",
+                "masking",
+                "pareo",
+                "chu2"
+              ],
+              "MyGO!!!!!": [
+                "takamatsu_tomori",
+                "chihaya_anon",
+                "kaname_raana",
+                "nagasaki_soyo",
+                "shiina_taki"
+              ],
+              "Ave Mujica": [
+                "togawa_sakiko",
+                "wakaba_mutsumi",
+                "misumi_uika",
+                "yahata_umiri",
+                "yuutenji_nyamu",
+                "oblivionis",
+                "mortis",
+                "doloris",
+                "timoris",
+                "amoris"
+              ]
+            }
+          }
+        ],
+        "personas": [
+          {
+            "name": "丰川祥子",
+            "match": [
+              "togawa_sakiko",
+              "oblivionis"
+            ]
+          },
+          {
+            "name": "若叶睦",
+            "match": [
+              "wakaba_mutsumi",
+              "mortis"
+            ]
+          },
+          {
+            "name": "三角初华",
+            "match": [
+              "misumi_uika",
+              "doloris"
+            ]
+          },
+          {
+            "name": "八幡海铃",
+            "match": [
+              "yahata_umiri",
+              "timoris"
+            ]
+          },
+          {
+            "name": "祐天寺若麦",
+            "match": [
+              "yuutenji_nyamu",
+              "amoris"
+            ]
+          },
+          {
+            "name": "奥泽美咲",
+            "match": [
+              "okusawa_misaki",
+              "michelle"
+            ]
+          }
+        ]
+      },
+      "honkai:_star_rail": {
+        "facets": [
+          {
+            "id": "faction",
+            "name": "阵营 / 星球",
+            "groups": {
+              "星穹列车": [
+                "stelle",
+                "caelus",
+                "march_7th",
+                "dan_heng",
+                "imbibitor_lunae",
+                "himeko",
+                "welt_yang",
+                "pom-pom",
+                "sunday"
+              ],
+              "星核猎手": [
+                "kafka",
+                "silver_wolf",
+                "blade",
+                "firefly",
+                "sam_(honkai:_star_rail)"
+              ],
+              "空间站 / 博识学会": [
+                "herta",
+                "the_herta",
+                "asta",
+                "arlan",
+                "ruan_mei",
+                "dr._ratio",
+                "screwllum",
+                "stephen_lloyd"
+              ],
+              "雅利洛-VI": [
+                "bronya_(honkai:_star_rail)",
+                "seele",
+                "gepard",
+                "serval",
+                "lynx",
+                "clara",
+                "svarog",
+                "natasha",
+                "sampo",
+                "pela",
+                "hook",
+                "luka",
+                "cocolia"
+              ],
+              "仙舟联盟": [
+                "jing_yuan",
+                "fu_xuan",
+                "jingliu",
+                "luocha",
+                "tingyun",
+                "fugue",
+                "yukong",
+                "yanqing",
+                "bailu",
+                "qingque",
+                "sushang",
+                "guinaifen",
+                "huohuo",
+                "xueyi",
+                "hanya",
+                "feixiao",
+                "jiaoqiu",
+                "moze",
+                "lingsha",
+                "yunli"
+              ],
+              "匹诺康尼 / 巡海游侠": [
+                "acheron",
+                "black_swan",
+                "sparkle",
+                "robin",
+                "sunday",
+                "gallagher",
+                "misha",
+                "boothill",
+                "rappa",
+                "firefly"
+              ],
+              "星际和平公司": [
+                "topaz",
+                "aventurine",
+                "jade",
+                "opal"
+              ],
+              "翁法罗斯 / 黄金裔": [
+                "aglaea",
+                "tribbie",
+                "mydei",
+                "castorice",
+                "anaxa",
+                "hyacine",
+                "cipher",
+                "phainon",
+                "cyrene",
+                "hysilens",
+                "cerydra"
+              ]
+            }
+          }
+        ],
+        "personas": [
+          {
+            "name": "丹恒",
+            "match": [
+              "dan_heng",
+              "imbibitor_lunae"
+            ]
+          },
+          {
+            "name": "黑塔",
+            "match": [
+              "herta",
+              "the_herta"
+            ]
+          },
+          {
+            "name": "流萤",
+            "match": [
+              "firefly",
+              "sam_(honkai:_star_rail)"
+            ]
+          },
+          {
+            "name": "停云 / 忘归人",
+            "match": [
+              "tingyun",
+              "fugue"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
