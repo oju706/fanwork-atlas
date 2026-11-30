@@ -1,11 +1,12 @@
 {
-  "version": "2026.11.30-v3.1.1",
-  "packFile": "fanwork_v2_v311.json.gz",
-  "packSizeBytes": 10362121,
-  "updatedAt": "2026-11-30T02:51:50Z",
-  "count": 117393,
-  "works": 6772,
-  "outfitsCount": 6521,
-  "taxonomyWorks": 83,
-  "patches": []
+  "version": "2026.11.30-v3.5.1",
+  "packFile": "fanwork_v2_v351.json.gz",
+  "packSizeBytes": 11989706,
+  "updatedAt": "2026-11-30T22:05:00Z",
+  "count": 127718,
+  "works": 6784,
+  "outfitsCount": 11997,
+  "taxonomyWorks": 1918,
+  "patches": [],
+  "notes": "v3.5.1 全库系列归类大整理版：在 v3.5.0（127,719 角色 / 11,997 服装 / 6,784 作品）基础上，将已归组系列作品从 418 部大幅整理至 2052 部（+1634 部，覆盖 776 个大系列），全面收口 Love Live!、刺客信条、超级战队、假面骑士、奥特曼、高达、光之美少女、偶像大师、最终幻想、火焰纹章、炼金工房、传说等系列归属。"
 }
