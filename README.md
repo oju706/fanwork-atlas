@@ -4,7 +4,7 @@
 
 当前云端主库为 `v3.1.1`，含 **117,393 条角色记录**、**6,772 部作品**、**6,521 套独立服装**。**83 部作品**有专属作品内分类，共 **344 个分组**。
 
-[云端清单](https://raw.githubusercontent.com/oju706/fanwork-atlas/main/manifest.json) · [下载 v3.1.1 数据包](https://raw.githubusercontent.com/oju706/fanwork-atlas/main/fanwork_v2_v311.json.gz)
+[云端清单](https://raw.githubusercontent.com/oju706/fanwork-atlas/refs/heads/main/manifest.json) · [下载 v3.1.1 数据包](https://raw.githubusercontent.com/oju706/fanwork-atlas/main/fanwork_v2_v311.json.gz)
 
 ## 为什么做这个架构？
 
@@ -29,7 +29,7 @@
 
 ### 2. 配置智绘姬 (`st-chatu8`)
 1. 刷新页面，点击悬浮球打开「同人图鉴」面板。
-2. 切到「设置」→ 点击「☁️ 检查并下载云端最新词库」（或导入本地 `.json.gz` 数据包）。
+2. 切到「设置」，填入上面的云端清单地址，再点击「☁️ 检查并下载云端最新词库」（或导入本地 `.json.gz` 数据包）。
 3. 在智绘姬「发送数据」页刷新世界书，**仅勾选 `【同人图鉴_动态绿灯】`** 即可完成联动。
 
 ## 自建与托管你自己的数据包

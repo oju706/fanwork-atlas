@@ -1,20 +1,20 @@
 # Fanwork Atlas v3.1 云端数据包对接规范（搓画风 APP 专用）
 
-> 本页的规范与最小样例对应 v3.1。正式词库的版本和包名以 [仓库云端清单](https://raw.githubusercontent.com/oju706/fanwork-atlas/main/manifest.json) 为准。
+> 本页的规范与最小样例对应 v3.1。正式词库的版本和包名以 [仓库云端清单](https://raw.githubusercontent.com/oju706/fanwork-atlas/refs/heads/main/manifest.json) 为准。
 
 本规范用于将 GitHub 托管的 **同人图鉴 `v3.1`**（117,393 角色 / 6,772 作品 / 6,521 独立服装 / 83 部热门大作细分分类）安全、流畅地接入前端/桌面端「搓画风 / Prompt 组合 APP」。
 
 ## 1. 云端地址与抗缓存拉取策略
 
 * **Raw 清单地址（拉 `manifest.json` 必须首选，加时间戳破缓存）**：
-  `https://raw.githubusercontent.com/oju706/fanwork-atlas/main/manifest.json`
+  `https://raw.githubusercontent.com/oju706/fanwork-atlas/refs/heads/main/manifest.json`
 * **jsDelivr 镜像地址（下载 `.json.gz` 压缩包首选，失败自动回退 Raw）**：
   `https://cdn.jsdelivr.net/gh/oju706/fanwork-atlas@main/`
 
 > 为什么不能直接全走 jsDelivr？因为 `@main/manifest.json` 在 CDN 会缓存 12～24 小时；而 `fanwork_v2_v31.json.gz` 文件名带版本号，走 jsDelivr 既快又不会读到旧包。
 
 ### 标准拉取与解压流程（浏览器原生，零第三方依赖）
-1. 请求 `https://raw.githubusercontent.com/oju706/fanwork-atlas/main/manifest.json?t=${Date.now()}`（8s 超时，失败回退 jsDelivr）。
+1. 请求 `https://raw.githubusercontent.com/oju706/fanwork-atlas/refs/heads/main/manifest.json?t=${Date.now()}`（8s 超时，失败回退 jsDelivr）。
 2. 读取 `manifest.version` 和 `manifest.packFile`（例如 `fanwork_v2_v31.json.gz`）。若与本地 IndexedDB 已存版本一致，直接跳过下载。
 3. 优先请求 `https://cdn.jsdelivr.net/gh/oju706/fanwork-atlas@main/${manifest.packFile}`（30s 超时，失败回退 Raw 同路径）。
 4. 使用浏览器原生 `DecompressionStream('gzip')` 解压 `ArrayBuffer` → UTF-8 文本 → `JSON.parse()`。
