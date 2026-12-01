@@ -1,0 +1,78 @@
+{
+  "format": "sharded-v1",
+  "version": "2026.12.01-v3.6.0",
+  "updatedAt": "2026-12-01",
+  "count": 130492,
+  "outfitsCount": 15464,
+  "shardCharSize": 25000,
+  "shardOutfitSize": 20000,
+  "chunkSize": 500,
+  "totalBytes": 12681264,
+  "meta": {
+    "file": "shards/meta.json.gz",
+    "sha256": "6a60c225408fac9a3fff4696e6112ba68743726c50cc701ed6800a75eb6141ff",
+    "bytes": 702872
+  },
+  "charShards": [
+    {
+      "id": "chars_00",
+      "file": "shards/chars_00.json.gz",
+      "start": 0,
+      "count": 25000,
+      "sha256": "0c37d26bfd5f316098abee50a1b336128617a4f37377dcf24d5e2ab7a7bba636",
+      "bytes": 1970874
+    },
+    {
+      "id": "chars_01",
+      "file": "shards/chars_01.json.gz",
+      "start": 25000,
+      "count": 25000,
+      "sha256": "5373ce5dd096c85c10f28911ddddba2c27e84c86d7387dc41f0e7d71d449374c",
+      "bytes": 2065135
+    },
+    {
+      "id": "chars_02",
+      "file": "shards/chars_02.json.gz",
+      "start": 50000,
+      "count": 25000,
+      "sha256": "4e521fbc7d950d032a64ef6d1d5895cfab436cc684f1f91ea954220574a9e7fc",
+      "bytes": 2099444
+    },
+    {
+      "id": "chars_03",
+      "file": "shards/chars_03.json.gz",
+      "start": 75000,
+      "count": 25000,
+      "sha256": "73ea6cf4ef314968783b76b062e5e8177c1cc2e953ef08aca18a642b2453db7e",
+      "bytes": 1982430
+    },
+    {
+      "id": "chars_04",
+      "file": "shards/chars_04.json.gz",
+      "start": 100000,
+      "count": 25000,
+      "sha256": "5ee1af9fbc57f55b0f6eaebad004f1d660f64fb64de7b1ab46b50f462189193f",
+      "bytes": 1929377
+    },
+    {
+      "id": "chars_05",
+      "file": "shards/chars_05.json.gz",
+      "start": 125000,
+      "count": 5492,
+      "sha256": "b2edd260eb0c71d46a7cfacaac8c315d7071a9c2fc4827b4420e2142f82fc9b4",
+      "bytes": 463531
+    }
+  ],
+  "outfitShards": [
+    {
+      "id": "outfits_00",
+      "file": "shards/outfits_00.json.gz",
+      "start": 0,
+      "count": 15464,
+      "sha256": "470751359d901c8ee5c0a642707969583ff9dab061e9ab3817d8e8027aeb24f6",
+      "bytes": 1467601
+    }
+  ],
+  "patches": [],
+  "notes": "v3.6.0 sharded-v1 分片差分云端包（130,492 角色 / 15,464 服装，单文件 < 2.5 MB，支持按片 SHA256 差分秒更）"
+}
