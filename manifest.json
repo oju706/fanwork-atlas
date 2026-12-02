@@ -1,82 +1,90 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.01-v3.6.0",
-  "updatedAt": "2026-12-01",
-  "count": 130492,
-  "outfitsCount": 15464,
+  "version": "2026.12.02-v3.8.0",
+  "updatedAt": "2026-12-02",
+  "count": 141055,
+  "outfitsCount": 25947,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
   "chunkSize": 500,
-  "totalBytes": 12681264,
+  "totalBytes": 14930791,
   "meta": {
-    "file": "v3.6.0/shards/meta.json.gz",
-    "sha256": "6a60c225408fac9a3fff4696e6112ba68743726c50cc701ed6800a75eb6141ff",
-    "bytes": 702872
+    "file": "v3.8.0/shards/meta.json.gz",
+    "sha256": "a1a961ba13e0869bc3e1f74195282062726ce2c53f90c1cbdad75425f5e5000a",
+    "bytes": 699954
   },
   "charShards": [
     {
       "id": "chars_00",
-      "file": "v3.6.0/shards/chars_00.json.gz",
+      "file": "v3.8.0/shards/chars_00.json.gz",
       "start": 0,
       "count": 25000,
-      "sha256": "0c37d26bfd5f316098abee50a1b336128617a4f37377dcf24d5e2ab7a7bba636",
-      "bytes": 1970874
+      "sha256": "e460141a2ddb54fd23c014699c417f2dbb2dc92fbb06ea08add0ef3b3d72ddd6",
+      "bytes": 2103782
     },
     {
       "id": "chars_01",
-      "file": "v3.6.0/shards/chars_01.json.gz",
+      "file": "v3.8.0/shards/chars_01.json.gz",
       "start": 25000,
       "count": 25000,
-      "sha256": "5373ce5dd096c85c10f28911ddddba2c27e84c86d7387dc41f0e7d71d449374c",
-      "bytes": 2065135
+      "sha256": "b52f4fef41cdd1a5dc0f8b75ae73772dd5bda87be08ab09c9cc6a91d71a594a0",
+      "bytes": 2204524
     },
     {
       "id": "chars_02",
-      "file": "v3.6.0/shards/chars_02.json.gz",
+      "file": "v3.8.0/shards/chars_02.json.gz",
       "start": 50000,
       "count": 25000,
-      "sha256": "4e521fbc7d950d032a64ef6d1d5895cfab436cc684f1f91ea954220574a9e7fc",
-      "bytes": 2099444
+      "sha256": "22eef4f889a83e11be4aa210a78342b55d597cb0948dbd8ab64c8a796ec98bdf",
+      "bytes": 2257758
     },
     {
       "id": "chars_03",
-      "file": "v3.6.0/shards/chars_03.json.gz",
+      "file": "v3.8.0/shards/chars_03.json.gz",
       "start": 75000,
       "count": 25000,
-      "sha256": "73ea6cf4ef314968783b76b062e5e8177c1cc2e953ef08aca18a642b2453db7e",
-      "bytes": 1982430
+      "sha256": "fbe63f58cf5330fc93b3246a4e4730337c65e75278a0e841cc1f6eefb20c63df",
+      "bytes": 2121946
     },
     {
       "id": "chars_04",
-      "file": "v3.6.0/shards/chars_04.json.gz",
+      "file": "v3.8.0/shards/chars_04.json.gz",
       "start": 100000,
       "count": 25000,
-      "sha256": "5ee1af9fbc57f55b0f6eaebad004f1d660f64fb64de7b1ab46b50f462189193f",
-      "bytes": 1929377
+      "sha256": "ecae43a26ab1e2d4ebe2ca029359944169e50890a69402625bdb494c019de74d",
+      "bytes": 2081880
     },
     {
       "id": "chars_05",
-      "file": "v3.6.0/shards/chars_05.json.gz",
+      "file": "v3.8.0/shards/chars_05.json.gz",
       "start": 125000,
-      "count": 5492,
-      "sha256": "b2edd260eb0c71d46a7cfacaac8c315d7071a9c2fc4827b4420e2142f82fc9b4",
-      "bytes": 463531
+      "count": 16055,
+      "sha256": "b70e224622c39a4d527934a5f85cceff9f5086cf5a737f86e2ef1f9032930e54",
+      "bytes": 1269327
     }
   ],
   "outfitShards": [
     {
       "id": "outfits_00",
-      "file": "v3.6.0/shards/outfits_00.json.gz",
+      "file": "v3.8.0/shards/outfits_00.json.gz",
       "start": 0,
-      "count": 15464,
-      "sha256": "470751359d901c8ee5c0a642707969583ff9dab061e9ab3817d8e8027aeb24f6",
-      "bytes": 1467601
+      "count": 20000,
+      "sha256": "e9ef0b9e1d43154f3178fff104a1ccb607b23c1f5995fb917da63b1b52343bd0",
+      "bytes": 1816699
+    },
+    {
+      "id": "outfits_01",
+      "file": "v3.8.0/shards/outfits_01.json.gz",
+      "start": 20000,
+      "count": 5947,
+      "sha256": "f5e6dc6e7b1f2a6b459ce059ca22774dbb55261c1a53bc21590bb3d0d3aa872a",
+      "bytes": 374921
     }
   ],
   "patches": [],
-  "notes": "v3.6.0 sharded-v1 分片差分云端包（130,492 角色 / 15,464 服装，单文件 < 2.5 MB，支持按片 SHA256 差分秒更）",
-  "packFile": "fanwork_v2_v360.json.gz",
-  "packSizeBytes": 12714470,
-  "works": 6807,
-  "taxonomyWorks": 1918
+  "notes": "v3.8.0 全库大清洗(合并401冗余作品wtag+格式卫生治理) + 净增10,563角色与10,507服装(总计141,055角色/6,406作品/25,947服装)",
+  "packFile": "fanwork_v2_v380.json.gz",
+  "packSizeBytes": 14972739,
+  "works": 6406,
+  "taxonomyWorks": 1843
 }
