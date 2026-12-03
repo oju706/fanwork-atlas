@@ -1,0 +1,94 @@
+{
+  "format": "sharded-v1",
+  "version": "2026.12.03-v4.0.0",
+  "updatedAt": "2026-12-03",
+  "count": 162132,
+  "outfitsCount": 36782,
+  "shardCharSize": 25000,
+  "shardOutfitSize": 20000,
+  "chunkSize": 500,
+  "totalBytes": 17024531,
+  "meta": {
+    "file": "shards/meta.json.gz",
+    "sha256": "ed2a8c36eaee4def120fb8d1a883919bc9ff62f8a56eb91872f24cfdd2df7065",
+    "bytes": 709366
+  },
+  "charShards": [
+    {
+      "id": "chars_00",
+      "file": "shards/chars_00.json.gz",
+      "start": 0,
+      "count": 25000,
+      "sha256": "c2db0a639501f0d4f267fff03eb66bdb6d26dc04629f2aa38b0abc5c721ac28a",
+      "bytes": 2103789
+    },
+    {
+      "id": "chars_01",
+      "file": "shards/chars_01.json.gz",
+      "start": 25000,
+      "count": 25000,
+      "sha256": "b52f4fef41cdd1a5dc0f8b75ae73772dd5bda87be08ab09c9cc6a91d71a594a0",
+      "bytes": 2204524
+    },
+    {
+      "id": "chars_02",
+      "file": "shards/chars_02.json.gz",
+      "start": 50000,
+      "count": 25000,
+      "sha256": "22eef4f889a83e11be4aa210a78342b55d597cb0948dbd8ab64c8a796ec98bdf",
+      "bytes": 2257758
+    },
+    {
+      "id": "chars_03",
+      "file": "shards/chars_03.json.gz",
+      "start": 75000,
+      "count": 25000,
+      "sha256": "fbe63f58cf5330fc93b3246a4e4730337c65e75278a0e841cc1f6eefb20c63df",
+      "bytes": 2121946
+    },
+    {
+      "id": "chars_04",
+      "file": "shards/chars_04.json.gz",
+      "start": 100000,
+      "count": 25000,
+      "sha256": "ecae43a26ab1e2d4ebe2ca029359944169e50890a69402625bdb494c019de74d",
+      "bytes": 2081880
+    },
+    {
+      "id": "chars_05",
+      "file": "shards/chars_05.json.gz",
+      "start": 125000,
+      "count": 25000,
+      "sha256": "5ec7fdc2cf160c705328e192989dac203259b34d3eb82ba404d2944cb360c8be",
+      "bytes": 1904098
+    },
+    {
+      "id": "chars_06",
+      "file": "shards/chars_06.json.gz",
+      "start": 150000,
+      "count": 12132,
+      "sha256": "ec82dbe33315baff4ab49705a322f9783f8e16c3b7e8d6065c0923e7baca1737",
+      "bytes": 879956
+    }
+  ],
+  "outfitShards": [
+    {
+      "id": "outfits_00",
+      "file": "shards/outfits_00.json.gz",
+      "start": 0,
+      "count": 20000,
+      "sha256": "e9ef0b9e1d43154f3178fff104a1ccb607b23c1f5995fb917da63b1b52343bd0",
+      "bytes": 1816699
+    },
+    {
+      "id": "outfits_01",
+      "file": "shards/outfits_01.json.gz",
+      "start": 20000,
+      "count": 16782,
+      "sha256": "a3687724805f5fe67b1e28b71e38c677048d26e2ef1e55cad8455c4f3816f22a",
+      "bytes": 944515
+    }
+  ],
+  "patches": [],
+  "notes": "v4.0.0 全维度缺口专场扩充(+10,658角色/+12新作品) + 服装薄弱细类与奇幻国风内衣专场扩充(+5,400服装)(总计162,132角色/6,760作品/36,782服装)"
+}
