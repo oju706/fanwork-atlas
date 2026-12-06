@@ -1,22 +1,22 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.05-v4.3.0",
-  "updatedAt": "2026-12-05",
+  "version": "2026.12.06-v4.4.0",
+  "updatedAt": "2026-12-06",
   "count": 202932,
   "outfitsCount": 57945,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
   "chunkSize": 500,
-  "totalBytes": 21019195,
+  "totalBytes": 21037732,
   "meta": {
-    "file": "v4.3.0/shards/meta.json.gz",
-    "sha256": "692490eb50abbb47aeed7caae44ffbac473f0b732887eae453151d0cb05fbf2e",
-    "bytes": 762493
+    "file": "v4.4.0/shards/meta.json.gz",
+    "bytes": 781030,
+    "sha256": "9af0e53f7fa111d8fbdfc7a78da2cbfe1d769107b94ab80b772d9d7a60f39050"
   },
   "charShards": [
     {
       "id": "chars_00",
-      "file": "v4.3.0/shards/chars_00.json.gz",
+      "file": "v4.4.0/shards/chars_00.json.gz",
       "start": 0,
       "count": 25000,
       "sha256": "c2db0a639501f0d4f267fff03eb66bdb6d26dc04629f2aa38b0abc5c721ac28a",
@@ -24,7 +24,7 @@
     },
     {
       "id": "chars_01",
-      "file": "v4.3.0/shards/chars_01.json.gz",
+      "file": "v4.4.0/shards/chars_01.json.gz",
       "start": 25000,
       "count": 25000,
       "sha256": "b52f4fef41cdd1a5dc0f8b75ae73772dd5bda87be08ab09c9cc6a91d71a594a0",
@@ -32,7 +32,7 @@
     },
     {
       "id": "chars_02",
-      "file": "v4.3.0/shards/chars_02.json.gz",
+      "file": "v4.4.0/shards/chars_02.json.gz",
       "start": 50000,
       "count": 25000,
       "sha256": "22eef4f889a83e11be4aa210a78342b55d597cb0948dbd8ab64c8a796ec98bdf",
@@ -40,7 +40,7 @@
     },
     {
       "id": "chars_03",
-      "file": "v4.3.0/shards/chars_03.json.gz",
+      "file": "v4.4.0/shards/chars_03.json.gz",
       "start": 75000,
       "count": 25000,
       "sha256": "fbe63f58cf5330fc93b3246a4e4730337c65e75278a0e841cc1f6eefb20c63df",
@@ -48,7 +48,7 @@
     },
     {
       "id": "chars_04",
-      "file": "v4.3.0/shards/chars_04.json.gz",
+      "file": "v4.4.0/shards/chars_04.json.gz",
       "start": 100000,
       "count": 25000,
       "sha256": "ecae43a26ab1e2d4ebe2ca029359944169e50890a69402625bdb494c019de74d",
@@ -56,7 +56,7 @@
     },
     {
       "id": "chars_05",
-      "file": "v4.3.0/shards/chars_05.json.gz",
+      "file": "v4.4.0/shards/chars_05.json.gz",
       "start": 125000,
       "count": 25000,
       "sha256": "5ec7fdc2cf160c705328e192989dac203259b34d3eb82ba404d2944cb360c8be",
@@ -64,7 +64,7 @@
     },
     {
       "id": "chars_06",
-      "file": "v4.3.0/shards/chars_06.json.gz",
+      "file": "v4.4.0/shards/chars_06.json.gz",
       "start": 150000,
       "count": 25000,
       "sha256": "59ba564ee061142522da43a977e2c299d48473abf18b9302ca7dd7726a3e8243",
@@ -72,7 +72,7 @@
     },
     {
       "id": "chars_07",
-      "file": "v4.3.0/shards/chars_07.json.gz",
+      "file": "v4.4.0/shards/chars_07.json.gz",
       "start": 175000,
       "count": 25000,
       "sha256": "9008ca529970f5344c12084d008c870aa8a211089500da2348858d8fde7baff3",
@@ -80,7 +80,7 @@
     },
     {
       "id": "chars_08",
-      "file": "v4.3.0/shards/chars_08.json.gz",
+      "file": "v4.4.0/shards/chars_08.json.gz",
       "start": 200000,
       "count": 2932,
       "sha256": "16ba9dfbfcfe7f35d6f71ab1e71bd15d0a27cdd8fa81c5dd4e2fed67c8282024",
@@ -90,7 +90,7 @@
   "outfitShards": [
     {
       "id": "outfits_00",
-      "file": "v4.3.0/shards/outfits_00.json.gz",
+      "file": "v4.4.0/shards/outfits_00.json.gz",
       "start": 0,
       "count": 20000,
       "sha256": "e9ef0b9e1d43154f3178fff104a1ccb607b23c1f5995fb917da63b1b52343bd0",
@@ -98,7 +98,7 @@
     },
     {
       "id": "outfits_01",
-      "file": "v4.3.0/shards/outfits_01.json.gz",
+      "file": "v4.4.0/shards/outfits_01.json.gz",
       "start": 20000,
       "count": 20000,
       "sha256": "4726887c31632ecba0273afb0f2c81718f3771a5a6c8f398bdf5b2bdb28c8ef4",
@@ -106,15 +106,16 @@
     },
     {
       "id": "outfits_02",
-      "file": "v4.3.0/shards/outfits_02.json.gz",
+      "file": "v4.4.0/shards/outfits_02.json.gz",
       "start": 40000,
       "count": 17945,
       "sha256": "fb9551c7c03d91a4a332c87e2a5f2bf400535731a3c63c48bebae45fa0907960",
       "bytes": 974965
     }
   ],
-  "packFile": "fanwork_v2_v430.json.gz",
-  "packSizeBytes": 21064414,
+  "notes": "v4.4.0 新增 25 部作品的细分分类规则，沿用 v4.3.0 的完整角色与服装分片。",
+  "packFile": "fanwork_v2_v440.json.gz",
+  "packSizeBytes": 21082548,
   "works": 8439,
-  "taxonomyWorks": 1843
+  "taxonomyWorks": 1868
 }
