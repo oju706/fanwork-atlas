@@ -84,12 +84,12 @@
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "sha256": "a718f755ce34ead4f565208fc6e458108a3ac50d693091face4b4f55312803fc",
-    "bytes": 91830,
+    "sha256": "a5c35c92fde466b0e749b59de614d2d56214e8e363e8644516f88bff31956031",
+    "bytes": 100769,
     "count": 108113,
-    "matchedCount": 107008,
+    "matchedCount": 105989,
     "updatedAt": "2026-12-06",
     "updateCadenceDays": 14,
-    "source": "Danbooru / StoryAura Snapshot"
+    "source": "Danbooru Live API (2026-12-06)"
   }
 }
