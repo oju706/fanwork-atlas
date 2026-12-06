@@ -2,16 +2,14 @@
   "format": "sharded-v1",
   "version": "2026.12.06-v4.4.0",
   "updatedAt": "2026-12-06",
-  "count": 202932,
+  "count": 101973,
   "outfitsCount": 57945,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
-  "chunkSize": 500,
-  "totalBytes": 21037732,
   "meta": {
     "file": "v4.4.0/shards/meta.json.gz",
-    "bytes": 781030,
-    "sha256": "9af0e53f7fa111d8fbdfc7a78da2cbfe1d769107b94ab80b772d9d7a60f39050"
+    "bytes": 746308,
+    "sha256": "cec5c63ba5db0887e42eece9c28b93ddbef9517b2f952c77a88124b644f69d0c"
   },
   "charShards": [
     {
@@ -19,72 +17,40 @@
       "file": "v4.4.0/shards/chars_00.json.gz",
       "start": 0,
       "count": 25000,
-      "sha256": "c2db0a639501f0d4f267fff03eb66bdb6d26dc04629f2aa38b0abc5c721ac28a",
-      "bytes": 2103789
+      "bytes": 2285202,
+      "sha256": "a211acf98556ab35246d0bb159f223f54446ffb0bc58d4a63fe4b31447521af4"
     },
     {
       "id": "chars_01",
       "file": "v4.4.0/shards/chars_01.json.gz",
       "start": 25000,
       "count": 25000,
-      "sha256": "b52f4fef41cdd1a5dc0f8b75ae73772dd5bda87be08ab09c9cc6a91d71a594a0",
-      "bytes": 2204524
+      "bytes": 2335079,
+      "sha256": "18b10d6a9fdc177cbfee257a68e89fc6574fa3ef9fc24ba935ab7af99a3b8cc6"
     },
     {
       "id": "chars_02",
       "file": "v4.4.0/shards/chars_02.json.gz",
       "start": 50000,
       "count": 25000,
-      "sha256": "22eef4f889a83e11be4aa210a78342b55d597cb0948dbd8ab64c8a796ec98bdf",
-      "bytes": 2257758
+      "bytes": 2736436,
+      "sha256": "f0c25b13383248f6abda1fbc72fed538cc40d17dc1e7a97a3e11c5bec9d24188"
     },
     {
       "id": "chars_03",
       "file": "v4.4.0/shards/chars_03.json.gz",
       "start": 75000,
       "count": 25000,
-      "sha256": "fbe63f58cf5330fc93b3246a4e4730337c65e75278a0e841cc1f6eefb20c63df",
-      "bytes": 2121946
+      "bytes": 1233679,
+      "sha256": "969649a839fe229b7a69cc05f2fecbb9a292161eb5cceab949e7ab7de201f058"
     },
     {
       "id": "chars_04",
       "file": "v4.4.0/shards/chars_04.json.gz",
       "start": 100000,
-      "count": 25000,
-      "sha256": "ecae43a26ab1e2d4ebe2ca029359944169e50890a69402625bdb494c019de74d",
-      "bytes": 2081880
-    },
-    {
-      "id": "chars_05",
-      "file": "v4.4.0/shards/chars_05.json.gz",
-      "start": 125000,
-      "count": 25000,
-      "sha256": "5ec7fdc2cf160c705328e192989dac203259b34d3eb82ba404d2944cb360c8be",
-      "bytes": 1904098
-    },
-    {
-      "id": "chars_06",
-      "file": "v4.4.0/shards/chars_06.json.gz",
-      "start": 150000,
-      "count": 25000,
-      "sha256": "59ba564ee061142522da43a977e2c299d48473abf18b9302ca7dd7726a3e8243",
-      "bytes": 2178464
-    },
-    {
-      "id": "chars_07",
-      "file": "v4.4.0/shards/chars_07.json.gz",
-      "start": 175000,
-      "count": 25000,
-      "sha256": "9008ca529970f5344c12084d008c870aa8a211089500da2348858d8fde7baff3",
-      "bytes": 1254884
-    },
-    {
-      "id": "chars_08",
-      "file": "v4.4.0/shards/chars_08.json.gz",
-      "start": 200000,
-      "count": 2932,
-      "sha256": "16ba9dfbfcfe7f35d6f71ab1e71bd15d0a27cdd8fa81c5dd4e2fed67c8282024",
-      "bytes": 222401
+      "count": 1973,
+      "bytes": 193198,
+      "sha256": "510b4852f20b5c2d869c1f937c743205fa61cdc7e4b2cdf9d377bb7c7e4a571a"
     }
   ],
   "outfitShards": [
@@ -113,9 +79,11 @@
       "bytes": 974965
     }
   ],
-  "notes": "v4.4.0 新增 25 部作品的细分分类规则，沿用 v4.3.0 的完整角色与服装分片。",
+  "patches": [],
+  "chunkSize": 500,
+  "totalBytes": 13456860,
   "packFile": "fanwork_v2_v440.json.gz",
-  "packSizeBytes": 21082548,
-  "works": 8439,
+  "packSizeBytes": 13394844,
+  "works": 7004,
   "taxonomyWorks": 1868
 }
