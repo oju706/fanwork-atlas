@@ -1,5 +1,14 @@
 # 自动回填透明日志
 
+### 2026-12-07 09:04 UTC 作品元数据回填（绿灯 2 部，黄灯 14 部）
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 3 | sentou_yousei_yukikaze | Sentou Yousei Yukikaze → **战斗妖精雪风** | 2002 | green_wiki_jp_bangumi | https://bgm.tv/subject/2842 |
+| 3 | pokemon_tcg | Pokemon Tcg → **宝可梦集换式卡牌游戏** | 1996 | green_wiki_jp_bangumi | https://bgm.tv/subject/470087 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-07 08:58 UTC 作品元数据回填（绿灯 5 部，黄灯 14 部）
 
 | 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
