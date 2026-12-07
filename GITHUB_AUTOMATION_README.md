@@ -1,4 +1,4 @@
-# 同人图鉴 GitHub 自动化工作流套件（v2 · 绿灯直推免审版）
+# 同人图鉴 GitHub 自动化工作流套件（v2.2 · 全透明日志版）
 
 解压到 `oju706/fanwork-atlas` 仓库根目录并推送到 `main` 分支即可启用。
 
@@ -12,4 +12,9 @@
    - **黄灯留痕不污染主库**：单源英文模糊匹配或双源年份冲突的极少数条目不改主库，自动写入 `pending_meta_review.md` 留给你有空再看。
 3. **人工锁定表（`manual_lock.json`）**：任何你手工定稿、不想被脚本改动的 `wtag` 填进 `locked_wtags` 即可永久豁免。
 
-回填每周日北京时间 11:00 运行，默认每批最多 80 部作品，也可以从 Actions 手动触发。回填和每日热度任务在同一个队列里写入仓库根目录的 `manifest.json`。
+回填每周日北京时间 12:00 运行，默认每批最多 80 部作品，也可以从 Actions 手动触发。每日热度在北京时间 11:00 运行，两项任务在同一个队列里写入仓库根目录的 `manifest.json`。
+
+## 运行摘要和历史
+
+- 每日 Danbooru 同步的 Actions Summary 和 `posts_history.md` 记录匹配数变化、变动条数、耗时，以及从 0 补齐和涨幅最高的各 15 个角色。
+- 作品回填的 Actions Summary 记录绿灯与黄灯数量。有绿灯更新时，`backfill_history.md` 记录展示名、年份、命中方式和来源。待核对的黄灯候选记入 `pending_meta_review.md`。

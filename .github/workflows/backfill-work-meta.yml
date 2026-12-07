@@ -19,8 +19,8 @@ on:
         type: boolean
         default: false
   schedule:
-    # 每周日 UTC 03:00 自动执行一批，绿灯高置信度直推 main，黄灯疑难项记入 pending_meta_review.md
-    - cron: '0 3 * * 0'
+    # 周日 UTC 04:00（北京时间 12:00）回填，错开每日热度运行时间
+    - cron: '0 4 * * 0'
 
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run Wiki-Anchored Dual-Source Backfill
+      - name: Run Wiki-Anchored Dual-Source Backfill and write summary
         env:
           BATCH_SIZE: ${{ github.event.inputs.batch_size || '80' }}
           MIN_CHARS: ${{ github.event.inputs.min_chars || '2' }}
@@ -59,9 +59,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- manifest.json shards/meta.json.gz
-          if [[ -f pending_meta_review.md ]]; then
-            git add -- pending_meta_review.md
-          fi
+          for report in backfill_history.md pending_meta_review.md; do
+            if [[ -f "$report" ]]; then
+              git add -- "$report"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

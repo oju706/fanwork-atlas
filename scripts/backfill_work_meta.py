@@ -10,6 +10,7 @@
 import argparse
 import gzip
 import hashlib
+from html import escape
 import json
 import os
 import re
@@ -17,6 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import Counter
+from datetime import datetime, timezone
 
 UA = "oju706-fanwork-atlas-bot/2.0 (https://github.com/oju706/fanwork-atlas)"
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
@@ -209,6 +211,50 @@ def resolve_work(wtag: str):
     return None, None
 
 
+def markdown_cell(value):
+    text = escape(" ".join(str(value).splitlines()), quote=False)
+    return text.replace("|", "&#124;").replace("`", "&#96;").replace("[", "&#91;").replace("]", "&#93;")
+
+
+def write_summary(repo_dir, green_changes, yellow_items):
+    finished_at = datetime.now(timezone.utc)
+    lines = [
+        f"### {finished_at:%Y-%m-%d %H:%M UTC} 作品元数据回填（绿灯 {len(green_changes)} 部，黄灯 {len(yellow_items)} 部）",
+        "",
+    ]
+    if green_changes:
+        lines.extend([
+            "| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |",
+            "| ---: | :--- | :--- | ---: | :--- | :--- |",
+        ])
+        for count, tag, old_name, new_name, year, tier, source in green_changes:
+            name = markdown_cell(old_name)
+            if old_name != new_name:
+                name += f" → **{markdown_cell(new_name)}**"
+            lines.append(f"| {count} | {markdown_cell(tag)} | {name} | {year} | {tier} | {markdown_cell(source)} |")
+        lines.append("")
+    if yellow_items:
+        lines.extend(["黄灯候选记录在 `pending_meta_review.md`。", ""])
+    summary = "\n".join(lines) + "\n"
+
+    if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        try:
+            with open(summary_path, "a", encoding="utf-8") as summary_file:
+                summary_file.write(summary)
+        except OSError as error:
+            print(f"Could not write the Actions summary: {error}")
+
+    if green_changes:
+        history_path = os.path.join(repo_dir, "backfill_history.md")
+        header = "# 自动回填透明日志\n\n"
+        previous = ""
+        if os.path.exists(history_path):
+            with open(history_path, encoding="utf-8") as history_file:
+                previous = history_file.read().removeprefix(header)
+        with open(history_path, "w", encoding="utf-8") as history_file:
+            history_file.write(header + summary + previous)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-dir", default=".")
@@ -303,10 +349,12 @@ def main():
             "| ---: | :--- | :--- | :--- | :--- | :--- | :--- |",
         ]
         for c, wt, ocn, ncn, yr, tier, src in yellow_items:
-            lines.append(f"| {c} | `{wt}` | {ocn} | {ncn} | {yr} | `{tier}` | {src} |")
+            cells = (c, wt, ocn, ncn, yr, tier, src)
+            lines.append("| " + " | ".join(markdown_cell(value) for value in cells) + " |")
         with open(review_path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
 
+    write_summary(args.repo_dir, green_changes, yellow_items)
     print(f"DONE: green_applied={len(green_changes)}, yellow_logged={len(yellow_items)}, locked_skipped={len(locked)}")
 
 

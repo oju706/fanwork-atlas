@@ -1,18 +1,23 @@
 import datetime
 import gzip
 import hashlib
+from html import escape
 from http.client import IncompleteRead
 import json
+import os
 from pathlib import Path
 import re
 import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from zlib import error as ZlibError
 
 
 MANIFEST_PATH = Path("manifest.json")
 POSTS_PATH = Path("shards/posts_stats.json.gz")
+HISTORY_PATH = Path("posts_history.md")
+HISTORY_HEADER = "# 每日热度刷新透明日志\n\n"
 TAGS_URL = "https://danbooru.donmai.us/tags.json"
 USER_AGENT = "FanworkAtlas-PostCountSync/1.0 (https://github.com/oju706/fanwork-atlas)"
 CHARACTER_TAG = re.compile(r"角色的tag是([^\s，。]+)")
@@ -20,8 +25,8 @@ CHARACTER_CATEGORY = 4
 PAGE_SIZE = 1000
 
 
-def read_character_tags(manifest):
-    tags = []
+def read_characters(manifest):
+    characters = []
     for shard in sorted(manifest["charShards"], key=lambda entry: entry["start"]):
         path = Path(shard["file"])
         contents = path.read_bytes()
@@ -29,16 +34,36 @@ def read_character_tags(manifest):
             raise ValueError(f"Character shard does not match its checksum or size: {path}")
 
         records = json.loads(gzip.decompress(contents))["records"]
-        if shard["start"] != len(tags) or not isinstance(records, list) or len(records) != shard["count"]:
+        if shard["start"] != len(characters) or not isinstance(records, list) or len(records) != shard["count"]:
             raise ValueError(f"Character shard does not match its manifest range: {path}")
 
         for record in records:
             match = CHARACTER_TAG.search(record[3])
-            tags.append(match.group(1) if match else "")
+            tag = match.group(1) if match else ""
+            characters.append((record[0], tag))
 
-    if len(tags) != manifest["count"] or not any(tags):
+    if len(characters) != manifest["count"] or not any(tag for _, tag in characters):
         raise ValueError("Character shards do not match the catalog or contain no tags")
-    return tags
+    return characters
+
+
+def read_previous_posts(manifest):
+    entry = manifest.get("postsStats")
+    if not isinstance(entry, dict) or entry.get("file") != POSTS_PATH.as_posix():
+        return None
+    try:
+        contents = POSTS_PATH.read_bytes()
+        if len(contents) != entry.get("bytes") or hashlib.sha256(contents).hexdigest() != entry.get("sha256"):
+            return None
+        data = json.loads(gzip.decompress(contents))
+    except (OSError, EOFError, ValueError, ZlibError):
+        return None
+    if not isinstance(data, dict) or data.get("version") != manifest["version"]:
+        return None
+    posts = data.get("posts")
+    if not isinstance(posts, list) or len(posts) != manifest["count"] or any(type(n) is not int or n < 0 for n in posts):
+        return None
+    return posts
 
 
 def fetch_page(page):
@@ -109,12 +134,76 @@ def fetch_live_counts(target_tags):
     return counts, pages
 
 
+def markdown_cell(value):
+    text = escape(" ".join(str(value).splitlines()), quote=False)
+    return text.replace("|", "&#124;").replace("`", "&#96;").replace("[", "&#91;").replace("]", "&#93;")
+
+
+def write_summary(characters, previous, posts, matched, finished_at, elapsed):
+    lines = [f"### {finished_at:%Y-%m-%d %H:%M UTC} 每日 Danbooru 热度同步", ""]
+    if previous is None:
+        lines.extend([f"匹配 **{matched:,}** / {len(posts):,}，耗时 {elapsed:.1f} 秒。", "本轮建立热度对照基准。", ""])
+    else:
+        previous_matched = sum(value > 0 for value in previous)
+        changed = 0
+        newly_filled = []
+        risers = []
+        for (name, tag), old, new in zip(characters, previous, posts):
+            changed += old != new
+            if old == 0 and new > 0:
+                newly_filled.append((new, name, tag))
+            elif new > old:
+                risers.append((new - old, old, new, name, tag))
+        lines.extend([
+            f"匹配 {previous_matched:,} → **{matched:,}** / {len(posts):,}，变动 {changed:,} 条，耗时 {elapsed:.1f} 秒。",
+            "",
+        ])
+        if newly_filled:
+            lines.extend([
+                f"**从 0 补齐热度（共 {len(newly_filled):,} 条，展示前 15）**",
+                "",
+                "| 角色名 | Danbooru Tag | 最新帖数 |",
+                "| :--- | :--- | ---: |",
+            ])
+            for new, name, tag in sorted(newly_filled, key=lambda row: row[0], reverse=True)[:15]:
+                lines.append(f"| {markdown_cell(name)} | {markdown_cell(tag)} | {new:,} |")
+            lines.append("")
+        if risers:
+            lines.extend([
+                "**本轮热度增长 Top 15**",
+                "",
+                "| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |",
+                "| :--- | :--- | ---: | ---: |",
+            ])
+            for delta, old, new, name, tag in sorted(risers, key=lambda row: row[0], reverse=True)[:15]:
+                lines.append(f"| {markdown_cell(name)} | {markdown_cell(tag)} | {old:,} → {new:,} | +{delta:,} |")
+            lines.append("")
+
+    summary = "\n".join(lines) + "\n"
+    if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        try:
+            with Path(summary_path).open("a", encoding="utf-8") as summary_file:
+                summary_file.write(summary)
+        except OSError as error:
+            print(f"Could not write the Actions summary: {error}")
+
+    history = HISTORY_PATH.read_text(encoding="utf-8") if HISTORY_PATH.exists() else ""
+    recent = history.removeprefix(HISTORY_HEADER).splitlines()[:1500]
+    previous_sections = "\n".join(recent).rstrip()
+    if previous_sections:
+        previous_sections += "\n"
+    HISTORY_PATH.write_text(HISTORY_HEADER + summary + previous_sections, encoding="utf-8")
+
+
 def main():
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    tags = read_character_tags(manifest)
-    counts, pages = fetch_live_counts(set(tags) - {""})
-    posts = [counts.get(tag, 0) for tag in tags]
-    updated_at = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    characters = read_characters(manifest)
+    previous = read_previous_posts(manifest)
+    started_at = time.monotonic()
+    counts, pages = fetch_live_counts({tag for _, tag in characters if tag})
+    posts = [counts.get(tag, 0) for _, tag in characters]
+    finished_at = datetime.datetime.now(datetime.timezone.utc)
+    updated_at = finished_at.date().isoformat()
     metadata = {
         "updatedAt": updated_at,
         "updateCadenceDays": 1,
@@ -135,6 +224,7 @@ def main():
     manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
     POSTS_PATH.write_bytes(compressed)
     MANIFEST_PATH.write_text(manifest_text, encoding="utf-8")
+    write_summary(characters, previous, posts, metadata["matchedCount"], finished_at, time.monotonic() - started_at)
     print(f"Fetched {pages} pages, matched {metadata['matchedCount']}/{len(posts)} records, updatedAt={updated_at}")
 
 
