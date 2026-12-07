@@ -1,5 +1,17 @@
 # 自动回填透明日志
 
+### 2026-12-07 08:58 UTC 作品元数据回填（绿灯 5 部，黄灯 14 部）
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 3 | ore_no_natsuyasumi | Ore No Natsuyasumi | 2002 | green_wiki_jp_vndb | https://vndb.org/v6744 |
+| 3 | heartlovepowertemple | Heartlovepowertemple | 2022 | green_dual_consensus | https://vndb.org/v34454 + https://bgm.tv/subject/622337 |
+| 3 | kateikyoushi_no_onee-san | 家庭教师大姐姐 | 2005 | green_wiki_vndb_id | https://vndb.org/v360 |
+| 3 | jinsei | Jinsei | 2012 | green_wiki_jp_bangumi | https://bgm.tv/subject/39326 |
+| 3 | imooka | Imooka → **妹妹母亲～母性萝莉** | 2022 | green_wiki_jp_vndb | https://vndb.org/v33206 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-07 08:49 UTC 作品元数据回填（绿灯 12 部，黄灯 12 部）
 
 | 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |

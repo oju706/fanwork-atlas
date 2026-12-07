@@ -16,3 +16,5 @@
 | 4 | clash_of_clans | Clash Of Clans | 部落冲突 | 2012 | yellow_single_bangumi | https://bgm.tv/subject/61740 |
 | 4 | boku_ga_incubus_ni_naru_tame_ni_kyou_kara_succubus_to_lesson_shimasu | Boku Ga Incubus Ni Naru Tame Ni Kyou Kara Succubus To Lesson Shimasu | 为了当上家主，我从今天开始要和女仆们大干特干 | 2023 | yellow_single_vndb | https://vndb.org/v42448 |
 | 3 | desperado_(yotaro) | 亡命之徒（YOTARo） |  | 1996 | yellow_single_bangumi | https://bgm.tv/subject/470084 |
+| 3 | page_of_lambda | Page Of Lambda |  | 2024 | yellow_single_bangumi | https://bgm.tv/subject/607388 |
+| 3 | ninnindays | Ninnindays |  | 2019 | yellow_single_vndb | https://vndb.org/v26310 |
