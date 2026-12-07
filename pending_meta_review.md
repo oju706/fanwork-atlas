@@ -4,7 +4,13 @@
 
 | 角色数 | wtag | 当前展示名 | 候选译名 | 候选年份 | 原因 | 来源 |
 | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 9 | `norn's_dine` | Norn's Dine |  | 2025 | `yellow_single_vndb` | https://vndb.org/v47858 |
-| 5 | `existence` | Existence |  | 2010 | `yellow_single_bangumi` | https://bgm.tv/subject/58671 |
-| 4 | `mahoroba` | 真秀场 |  | VNDB:2000 vs BGM:2021 | `yellow_conflict` | https://vndb.org/v18499 / https://bgm.tv/subject/653523 |
-| 4 | `kisaku` | Kisaku |  | 2001 | `yellow_single_vndb` | https://vndb.org/v1131 |
+| 9 | norn's_dine | Norn's Dine |  | 2025 | yellow_single_vndb | https://vndb.org/v47858 |
+| 5 | existence | Existence |  | 2010 | yellow_single_bangumi | https://bgm.tv/subject/58671 |
+| 4 | mahoroba | 真秀场 |  | VNDB:2000 vs BGM:2021 | yellow_conflict | https://vndb.org/v18499 / https://bgm.tv/subject/653523 |
+| 4 | kisaku | Kisaku |  | 2001 | yellow_single_vndb | https://vndb.org/v1131 |
+| 4 | vbox | Vbox |  | 2012 | yellow_single_bangumi | https://bgm.tv/subject/51382 |
+| 4 | sakura_succubus | Sakura Succubus |  | 2020 | yellow_single_vndb | https://vndb.org/v28187 |
+| 4 | +anima | +anima | 幻兽天使 | 2000 | yellow_single_bangumi | https://bgm.tv/subject/33691 |
+| 4 | mythos_(vtuber) | Mythos |  | 2012 | yellow_single_bangumi | https://bgm.tv/subject/68103 |
+| 4 | moekan | Moekan |  | 2003 | yellow_single_vndb | https://vndb.org/v3139 |
+| 4 | clash_of_clans | Clash Of Clans | 部落冲突 | 2012 | yellow_single_bangumi | https://bgm.tv/subject/61740 |
