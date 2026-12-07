@@ -1,8 +1,8 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.06-v4.8.0",
-  "updatedAt": "2026-12-06T16:00:00Z",
-  "count": 108113,
+  "version": "2026.12.07-v5.0.0",
+  "updatedAt": "2026-12-07T07:45:00Z",
+  "count": 128216,
   "outfitsCount": 57945,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
@@ -43,9 +43,16 @@
       "id": "chars_04",
       "file": "shards/chars_04.json.gz",
       "start": 100000,
-      "sha256": "9d42a697e052b4592db914150d35966878123e056e19fc520f91924a3f39f7db",
-      "bytes": 881469,
-      "count": 8113
+      "sha256": "d59c3c3578af212522b70fc34ebd9b78690ceb2a23bfc0de441e4361019432ca",
+      "bytes": 1911462,
+      "count": 17500
+    },
+    {
+      "file": "shards/chars_05.json.gz",
+      "start": 117500,
+      "count": 10716,
+      "bytes": 1204097,
+      "sha256": "3e5234acce82a557b0d559d16d6ebab010bbdb5893f3f01f7ff3e968e6dc402a"
     }
   ],
   "outfitShards": [
@@ -78,18 +85,18 @@
   "variantNotesCount": 1934,
   "meta": {
     "file": "shards/meta.json.gz",
-    "sha256": "a79771222abcaf9963954cdc0721fda5ed9e21f7fca899619a46ebd32bbafaeb",
-    "bytes": 962551,
-    "workCount": 11477
+    "sha256": "a5be5f5b50233d6c5b42d03c62559016ed8025ed08cf9dbe6ac568546b780e7e",
+    "bytes": 993215,
+    "workCount": 12895
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "sha256": "a5c35c92fde466b0e749b59de614d2d56214e8e363e8644516f88bff31956031",
-    "bytes": 100769,
-    "count": 108113,
-    "matchedCount": 105989,
+    "sha256": "b17ed3d420a47e3eb3ffd6267d40c0398637ca7aeb25869005a6da496332d733",
+    "bytes": 91950,
+    "count": 128216,
+    "matchedCount": 126900,
     "updatedAt": "2026-12-06",
     "updateCadenceDays": 14,
-    "source": "Danbooru Live API (2026-12-06)"
+    "source": "Danbooru / StoryAura Snapshot"
   }
 }
