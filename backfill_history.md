@@ -1,5 +1,25 @@
 # 自动回填透明日志
 
+### 2026-12-07 09:11 UTC 作品元数据回填（绿灯 13 部，黄灯 18 部）
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 3 | sex_and_dungeon | Sex And Dungeon → **SEX&amp;迷宫！！** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/299176 |
+| 3 | kirakira_monstars | Kirakira Monstars → **熠熠星光魔物娘** | 2020 | green_wiki_jp_vndb | https://vndb.org/v24802 |
+| 3 | gokuto_jihen | Gokuto Jihen → **狱都事变** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/126977 |
+| 3 | towelket_wo_mou_ichido | Towelket Wo Mou Ichido → **毛毯再一次** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/213515 |
+| 3 | lilium_x_triangle | Lilium X Triangle | 2014 | green_wiki_jp_vndb | https://vndb.org/v13839 |
+| 3 | kimi_to_boku_to_eden_no_ringo | Kimi To Boku To Eden No Ringo → **你和我与伊甸园的苹果** | 2011 | green_wiki_jp_vndb | https://vndb.org/v5635 |
+| 3 | oushitsu_kyoushi_heine | Oushitsu Kyoushi Heine | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/179311 |
+| 3 | futakoi | Futakoi → **双恋** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/2642 |
+| 3 | othellonia | Othellonia → **逆转奥赛罗尼亚** | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/224011 |
+| 3 | megami_no_yuusha_wo_taosu_gesu_na_houhou | Megami No Yuusha Wo Taosu Gesu Na Houhou → **打倒女神勇者的下流手段** | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/223863 |
+| 3 | chichi_wa_eiyuu_haha_wa_seirei_musume_no_watashi_wa_tenseisha | Chichi Wa Eiyuu Haha Wa Seirei Musume No Watashi Wa Tenseisha → **转生后的我成了英雄爸爸和精灵妈妈的女儿** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/238972 |
+| 3 | marronni_yell | Marronni Yell | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/257312 |
+| 3 | mortal_kombat_(series) | Mortal Kombat | 1992 | green_wiki_jp_bangumi | https://bgm.tv/subject/280703 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-07 09:04 UTC 作品元数据回填（绿灯 2 部，黄灯 14 部）
 
 | 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |

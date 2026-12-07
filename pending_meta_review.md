@@ -18,3 +18,7 @@
 | 3 | desperado_(yotaro) | 亡命之徒（YOTARo） |  | 1996 | yellow_single_bangumi | https://bgm.tv/subject/470084 |
 | 3 | page_of_lambda | Page Of Lambda |  | 2024 | yellow_single_bangumi | https://bgm.tv/subject/607388 |
 | 3 | ninnindays | Ninnindays |  | 2019 | yellow_single_vndb | https://vndb.org/v26310 |
+| 3 | da_capo | Da Capo |  | VNDB:2002 vs BGM:2023 | yellow_conflict | https://vndb.org/v264 / https://bgm.tv/subject/461124 |
+| 3 | magical_tale | 魔法物语 | 魔法学园恋小小的魔法使 | 2004 | yellow_single_vndb | https://vndb.org/v2982 |
+| 3 | stargazer_(company) | Stargazer |  | 2010 | yellow_single_bangumi | https://bgm.tv/subject/101297 |
+| 3 | heart_gear | Heart Gear |  | 2019 | yellow_single_bangumi | https://bgm.tv/subject/280750 |
