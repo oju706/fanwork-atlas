@@ -1,0 +1,10 @@
+# 待人工确认作品清单（黄灯单源/冲突候选）
+
+以下条目未自动写入 `meta.json.gz`，有空可人工核对后写入或加入 `manual_lock.json`：
+
+| 角色数 | wtag | 当前展示名 | 候选译名 | 候选年份 | 原因 | 来源 |
+| ---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| 9 | `norn's_dine` | Norn's Dine |  | 2025 | `yellow_single_vndb` | https://vndb.org/v47858 |
+| 5 | `existence` | Existence |  | 2010 | `yellow_single_bangumi` | https://bgm.tv/subject/58671 |
+| 4 | `mahoroba` | 真秀场 |  | VNDB:2000 vs BGM:2021 | `yellow_conflict` | https://vndb.org/v18499 / https://bgm.tv/subject/653523 |
+| 4 | `kisaku` | Kisaku |  | 2001 | `yellow_single_vndb` | https://vndb.org/v1131 |
