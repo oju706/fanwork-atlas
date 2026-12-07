@@ -1,0 +1,70 @@
+name: Auto Backfill Work Years & Official Titles (Wiki-Anchored Green Direct Push)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: '本次最多扫描的作品数量（建议 50~120）'
+        required: false
+        type: number
+        default: 80
+      min_chars:
+        description: '仅处理角色数 >= 此阈值的活跃作品'
+        required: false
+        type: number
+        default: 2
+      only_year:
+        description: 'true=仅补年份与地区(保留原展示名)，false=高置信度同时回填官方简体中文名'
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    # 每周日 UTC 03:00 自动执行一批，绿灯高置信度直推 main，黄灯疑难项记入 pending_meta_review.md
+    - cron: '0 3 * * 0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-posts-main
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Wiki-Anchored Dual-Source Backfill
+        env:
+          BATCH_SIZE: ${{ github.event.inputs.batch_size || '80' }}
+          MIN_CHARS: ${{ github.event.inputs.min_chars || '2' }}
+          ONLY_YEAR: ${{ github.event.inputs.only_year || 'false' }}
+        run: >-
+          python3 -u scripts/backfill_work_meta.py
+          --repo-dir .
+          --limit "$BATCH_SIZE"
+          --min-chars "$MIN_CHARS"
+          --only-year "$ONLY_YEAR"
+      - name: Run 0-Tolerance Verification Gate
+        run: python3 scripts/verify_atlas.py .
+      - name: Commit & Push Verified Green Updates Directly to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- manifest.json shards/meta.json.gz
+          if [[ -f pending_meta_review.md ]]; then
+            git add -- pending_meta_review.md
+          fi
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(meta): wiki-anchored auto backfill work years & official titles"
+          git push origin HEAD:refs/heads/main

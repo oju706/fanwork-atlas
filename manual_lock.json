@@ -1,0 +1,4 @@
+{
+  "note": "列入 locked_wtags 的作品 wtag 永不被自动化脚本覆盖年份、分类或译名",
+  "locked_wtags": []
+}

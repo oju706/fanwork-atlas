@@ -1,0 +1,15 @@
+# 同人图鉴 GitHub 自动化工作流套件（v2 · 绿灯直推免审版）
+
+解压到 `oju706/fanwork-atlas` 仓库根目录并推送到 `main` 分支即可启用。
+
+## 工作流权限
+作品回填工作流使用 GitHub Actions 的 `GITHUB_TOKEN` 和工作流内声明的 `contents: write` 权限。数据校验工作流使用只读权限。
+
+## 套件内容
+1. **数据校验（`.github/workflows/verify-atlas.yml`）**检查数据提交及 PR，报告缺失 `id/file/sha256`、SHA 错配、重名与分类异常。每日 Danbooru 热度通过独立的工作流直接推送。
+2. **Wiki 锚定 + 双源共识全自动补年份（`.github/workflows/backfill-work-meta.yml`）**：
+   - **绿灯直推 `main`（免人工点 PR）**：先查 Danbooru Wiki 拿官方日文原名或直链 VNDB ID，再匹配 Bangumi / VNDB；凡满足「Wiki 直链 VNDB ID」「Wiki 日文原名精确命中」或「VNDB 与 Bangumi 双源年份一致」，过完 `verify_atlas.py` 门禁直接自动提交到 `main`。
+   - **黄灯留痕不污染主库**：单源英文模糊匹配或双源年份冲突的极少数条目不改主库，自动写入 `pending_meta_review.md` 留给你有空再看。
+3. **人工锁定表（`manual_lock.json`）**：任何你手工定稿、不想被脚本改动的 `wtag` 填进 `locked_wtags` 即可永久豁免。
+
+回填每周日北京时间 11:00 运行，默认每批最多 80 部作品，也可以从 Actions 手动触发。回填和每日热度任务在同一个队列里写入仓库根目录的 `manifest.json`。
