@@ -1,7 +1,7 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.07-v5.0.0",
-  "updatedAt": "2026-12-07T07:45:00Z",
+  "version": "2026.12.07-v5.0.1",
+  "updatedAt": "2026-12-07T08:00:00Z",
   "count": 128216,
   "outfitsCount": 57945,
   "shardCharSize": 25000,
@@ -86,13 +86,13 @@
   "variantNotesCount": 1934,
   "meta": {
     "file": "shards/meta.json.gz",
-    "sha256": "a5be5f5b50233d6c5b42d03c62559016ed8025ed08cf9dbe6ac568546b780e7e",
-    "bytes": 993215,
+    "sha256": "897697c24e6679f289b07d66a710c4bc22b9a0e41afdcc09e9cace06ee9be00e",
+    "bytes": 994689,
     "workCount": 12895
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "sha256": "46f54df81cf05c4a45ce0e91bd8585c58b50865f28601f2277cfa002c0b7a84a",
+    "sha256": "39882556d6cfa6a3679959bbcda1a2365e06635dec9c6cba03a2620463c6974e",
     "bytes": 106391,
     "count": 128216,
     "matchedCount": 125478,
