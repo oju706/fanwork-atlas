@@ -8,6 +8,11 @@ on:
         required: false
         type: number
         default: 80
+      batches:
+        description: '最多批次数（1～20），每 10 分钟一批，每 6 批汇总发布'
+        required: false
+        type: number
+        default: 1
       min_chars:
         description: '仅处理角色数 >= 此阈值的活跃作品'
         required: false
@@ -33,7 +38,7 @@ jobs:
   backfill:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: ${{ inputs.batches > 1 && 300 || 30 }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,32 +46,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run Wiki-Anchored Dual-Source Backfill and write summary
+      - name: Backfill work metadata and publish verified groups
         env:
           BATCH_SIZE: ${{ github.event.inputs.batch_size || '80' }}
+          BATCHES: ${{ github.event.inputs.batches || '1' }}
           MIN_CHARS: ${{ github.event.inputs.min_chars || '2' }}
           ONLY_YEAR: ${{ github.event.inputs.only_year || 'false' }}
         run: >-
-          python3 -u scripts/backfill_work_meta.py
+          python3 -u scripts/run_backfill_batches.py
           --repo-dir .
           --limit "$BATCH_SIZE"
           --min-chars "$MIN_CHARS"
           --only-year "$ONLY_YEAR"
-      - name: Run 0-Tolerance Verification Gate
-        run: python3 scripts/verify_atlas.py .
-      - name: Commit & Push Verified Green Updates Directly to main
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- manifest.json shards/meta.json.gz
-          for report in backfill_history.md pending_meta_review.md; do
-            if [[ -f "$report" ]]; then
-              git add -- "$report"
-            fi
-          done
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-            exit 0
-          fi
-          git commit -m "chore(meta): wiki-anchored auto backfill work years & official titles"
-          git push origin HEAD:refs/heads/main
+          --batches "$BATCHES"

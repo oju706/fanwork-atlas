@@ -216,12 +216,14 @@ def markdown_cell(value):
     return text.replace("|", "&#124;").replace("`", "&#96;").replace("[", "&#91;").replace("]", "&#93;")
 
 
-def write_summary(repo_dir, green_changes, yellow_items):
+def write_summary(repo_dir, green_changes, yellow_items, *, batches=None, scanned=None):
     finished_at = datetime.now(timezone.utc)
     lines = [
         f"### {finished_at:%Y-%m-%d %H:%M UTC} 作品元数据回填（绿灯 {len(green_changes)} 部，黄灯 {len(yellow_items)} 部）",
         "",
     ]
+    if batches is not None:
+        lines.extend([f"本次汇总 {batches} 批，共扫描 {scanned:,} 部作品。", ""])
     if green_changes:
         lines.extend([
             "| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |",
@@ -255,21 +257,9 @@ def write_summary(repo_dir, green_changes, yellow_items):
             history_file.write(header + summary + previous)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--repo-dir", default=".")
-    ap.add_argument("--limit", type=int, default=80)
-    ap.add_argument("--min-chars", type=int, default=2)
-    ap.add_argument("--only-year", type=str.lower, choices=("false", "true"), default="false")
-    args = ap.parse_args()
-    if args.limit <= 0:
-        ap.error("--limit must be positive")
-    if args.min_chars < 0:
-        ap.error("--min-chars must be non-negative")
-    only_year = args.only_year == "true"
-
+def backfill_batch(repo_dir, limit, min_chars, only_year, attempted):
     # Load manual_lock.json
-    lock_path = os.path.join(args.repo_dir, "manual_lock.json")
+    lock_path = os.path.join(repo_dir, "manual_lock.json")
     locked = set()
     if os.path.exists(lock_path):
         with open(lock_path, "r", encoding="utf-8") as lock_file:
@@ -281,24 +271,28 @@ def main():
             raise ValueError("manual_lock.json must provide a locked_wtags list of work tags")
         locked = set(locked_wtags)
 
-    mf_path = os.path.join(args.repo_dir, "manifest.json")
-    mf = json.load(open(mf_path, "r", encoding="utf-8"))
-    meta_path = os.path.join(args.repo_dir, mf["meta"]["file"])
-    meta = json.loads(gzip.decompress(open(meta_path, "rb").read()))
+    mf_path = os.path.join(repo_dir, "manifest.json")
+    with open(mf_path, encoding="utf-8") as manifest_file:
+        mf = json.load(manifest_file)
+    meta_path = os.path.join(repo_dir, mf["meta"]["file"])
+    with gzip.open(meta_path, "rt", encoding="utf-8") as meta_file:
+        meta = json.load(meta_file)
     wm = meta["workMeta"]
 
     wcnt = Counter()
     for cs in mf["charShards"]:
-        recs = json.loads(gzip.decompress(open(os.path.join(args.repo_dir, cs["file"]), "rb").read()))["records"]
+        with gzip.open(os.path.join(repo_dir, cs["file"]), "rt", encoding="utf-8") as char_file:
+            recs = json.load(char_file)["records"]
         for r in recs:
             wcnt[r[7]] += 1
 
     targets = [
         k for k, v in wm.items()
-        if (not v[2] or v[2] == 0) and wcnt[k] >= args.min_chars and k not in SKIP_WTAGS and k not in locked
+        if not v[2] and wcnt[k] >= min_chars and k not in SKIP_WTAGS and k not in locked and k not in attempted
     ]
     targets.sort(key=lambda x: -wcnt[x])
-    targets = targets[: args.limit]
+    targets = targets[:limit]
+    attempted.update(targets)
 
     existing_cns = {v[3]: k for k, v in wm.items()}
     green_changes = []
@@ -338,24 +332,43 @@ def main():
         with open(mf_path, "w", encoding="utf-8") as f:
             json.dump(mf, f, ensure_ascii=False, indent=2)
 
-    review_path = os.path.join(args.repo_dir, "pending_meta_review.md")
-    if yellow_items:
-        lines = [
-            "# 待人工确认作品清单（黄灯单源/冲突候选）",
-            "",
-            "以下条目未自动写入 `meta.json.gz`，有空可人工核对后写入或加入 `manual_lock.json`：",
-            "",
-            "| 角色数 | wtag | 当前展示名 | 候选译名 | 候选年份 | 原因 | 来源 |",
-            "| ---: | :--- | :--- | :--- | :--- | :--- | :--- |",
-        ]
-        for c, wt, ocn, ncn, yr, tier, src in yellow_items:
-            cells = (c, wt, ocn, ncn, yr, tier, src)
-            lines.append("| " + " | ".join(markdown_cell(value) for value in cells) + " |")
-        with open(review_path, "w", encoding="utf-8") as f:
-            f.write("\n".join(lines) + "\n")
+    return len(targets), green_changes, yellow_items, len(locked)
 
+
+def write_pending_review(repo_dir, yellow_items):
+    if not yellow_items:
+        return
+    lines = [
+        "# 待人工确认作品清单（黄灯单源/冲突候选）",
+        "",
+        "黄灯条目供人工核对，也可以把对应作品加入 `manual_lock.json`。",
+        "",
+        "| 角色数 | wtag | 当前展示名 | 候选译名 | 候选年份 | 原因 | 来源 |",
+        "| ---: | :--- | :--- | :--- | :--- | :--- | :--- |",
+    ]
+    for row in yellow_items:
+        lines.append("| " + " | ".join(markdown_cell(value) for value in row) + " |")
+    with open(os.path.join(repo_dir, "pending_meta_review.md"), "w", encoding="utf-8") as review_file:
+        review_file.write("\n".join(lines) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repo-dir", default=".")
+    ap.add_argument("--limit", type=int, default=80)
+    ap.add_argument("--min-chars", type=int, default=2)
+    ap.add_argument("--only-year", type=str.lower, choices=("false", "true"), default="false")
+    args = ap.parse_args()
+    if args.limit <= 0:
+        ap.error("--limit must be positive")
+    if args.min_chars < 0:
+        ap.error("--min-chars must be non-negative")
+    _, green_changes, yellow_items, locked_count = backfill_batch(
+        args.repo_dir, args.limit, args.min_chars, args.only_year == "true", set()
+    )
+    write_pending_review(args.repo_dir, yellow_items)
     write_summary(args.repo_dir, green_changes, yellow_items)
-    print(f"DONE: green_applied={len(green_changes)}, yellow_logged={len(yellow_items)}, locked_skipped={len(locked)}")
+    print(f"DONE: green_applied={len(green_changes)}, yellow_logged={len(yellow_items)}, locked_skipped={locked_count}")
 
 
 if __name__ == "__main__":
