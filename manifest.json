@@ -48,6 +48,7 @@
       "count": 17500
     },
     {
+      "id": "chars_05",
       "file": "shards/chars_05.json.gz",
       "start": 117500,
       "count": 10716,
