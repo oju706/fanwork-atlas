@@ -8,6 +8,7 @@
   Single-source English-only match or conflicting years between sources.
 - Respects manual_lock.json (locked_wtags are never modified)."""
 import argparse
+from email.utils import parsedate_to_datetime
 import gzip
 import hashlib
 from html import escape
@@ -15,6 +16,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -26,6 +28,8 @@ KANA_RE = re.compile(r"[\u3040-\u30ff]")
 JP_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
 NORM_RE = re.compile(r"[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]+")
 VNDB_ID_RE = re.compile(r"vndb\.org/(v\d+)", re.I)
+VNDB_REQUEST_INTERVAL = 1.6  # At most 200 requests per 5 minutes.
+vndb_next_request = 0.0
 
 SKIP_WTAGS = {
     "original", "indie_virtual_youtuber", "indie_utaite", "greek_mythology",
@@ -43,14 +47,49 @@ def wtag_to_query(wtag: str) -> str:
     return q.replace("_", " ").strip()
 
 
+class SourceThrottled(RuntimeError):
+    pass
+
+
+def retry_after_seconds(value):
+    if value is not None:
+        if value.isdecimal():
+            return max(1, int(value))
+        try:
+            retry_at = parsedate_to_datetime(value)
+            return max(1, (retry_at - datetime.now(timezone.utc)).total_seconds())
+        except (ValueError, TypeError, OverflowError):
+            pass
+    return 60
+
+
 def http_json(url: str, payload=None, timeout=15):
+    global vndb_next_request
+
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     headers = {"User-Agent": UA, "Accept": "application/json"}
     if data is not None:
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode("utf-8"))
+    host = urllib.parse.urlsplit(url).hostname
+    for attempt in range(3):
+        if host == "api.vndb.org":
+            remaining = vndb_next_request - time.monotonic()
+            if remaining > 0:
+                time.sleep(remaining)
+            vndb_next_request = time.monotonic() + VNDB_REQUEST_INTERVAL
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            if error.code != 429:
+                raise
+            delay = retry_after_seconds(error.headers.get("Retry-After") if error.headers else None)
+            error.close()
+            if attempt == 2:
+                raise SourceThrottled(f"{host} repeatedly returned HTTP 429 after waiting to retry") from error
+            print(f"{host} rate limited the request. Retrying after {delay:.0f}s.", flush=True)
+            time.sleep(delay)
 
 
 def fetch_danbooru_wiki_anchor(wtag: str):
@@ -58,6 +97,8 @@ def fetch_danbooru_wiki_anchor(wtag: str):
     url = "https://danbooru.donmai.us/wiki_pages/" + urllib.parse.quote(wtag, safe="") + ".json"
     try:
         d = http_json(url, timeout=12)
+    except SourceThrottled:
+        raise
     except Exception:
         return {"vndb_id": "", "jp_names": []}
     if not isinstance(d, dict):
@@ -102,6 +143,8 @@ def query_vndb_by_id(vid: str):
         )
         items = res.get("results") or []
         return parse_vndb_item(items[0]) if items else None
+    except SourceThrottled:
+        raise
     except Exception:
         return None
 
@@ -112,6 +155,8 @@ def query_vndb_search(q: str, exact_targets: set):
             "https://api.vndb.org/kana/vn",
             {"filters": ["search", "=", q], "fields": "id,title,alttitle,released,titles.lang,titles.title", "results": 5},
         )
+    except SourceThrottled:
+        raise
     except Exception:
         return None
     for item in res.get("results") or []:
@@ -128,6 +173,8 @@ def query_vndb_search(q: str, exact_targets: set):
 def query_bangumi_search(q: str, exact_targets: set):
     try:
         res = http_json("https://api.bgm.tv/v0/search/subjects?limit=5", {"keyword": q, "sort": "match"})
+    except SourceThrottled:
+        raise
     except Exception:
         return None
     for item in res.get("data") or []:
@@ -257,7 +304,7 @@ def write_summary(repo_dir, green_changes, yellow_items, *, batches=None, scanne
             history_file.write(header + summary + previous)
 
 
-def backfill_batch(repo_dir, limit, min_chars, only_year, attempted):
+def backfill_batch(repo_dir, limit, min_chars, only_year, attempted, *, max_chars=None):
     # Load manual_lock.json
     lock_path = os.path.join(repo_dir, "manual_lock.json")
     locked = set()
@@ -288,7 +335,8 @@ def backfill_batch(repo_dir, limit, min_chars, only_year, attempted):
 
     targets = [
         k for k, v in wm.items()
-        if not v[2] and wcnt[k] >= min_chars and k not in SKIP_WTAGS and k not in locked and k not in attempted
+        if not v[2] and wcnt[k] >= min_chars and (max_chars is None or wcnt[k] <= max_chars)
+        and k not in SKIP_WTAGS and k not in locked and k not in attempted
     ]
     targets.sort(key=lambda x: -wcnt[x])
     targets = targets[:limit]

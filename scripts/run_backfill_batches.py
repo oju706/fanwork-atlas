@@ -10,7 +10,7 @@ from backfill_work_meta import backfill_batch, write_pending_review, write_summa
 
 
 BATCH_INTERVAL_SECONDS = 600
-BATCHES_PER_PUBLISH = 6
+PUBLISH_INTERVAL_SECONDS = 3600
 MAX_BATCHES = 20
 VERIFIER = Path(__file__).with_name("verify_atlas.py").resolve()
 
@@ -43,7 +43,7 @@ def publish_group(repo_dir, pending, green, yellow, batches, scanned):
     git(repo_dir, "push", "origin", "HEAD:refs/heads/main")
 
 
-def run_batches(repo_dir, batch_limit, min_chars, only_year, batches):
+def run_batches(repo_dir, batch_limit, min_chars, only_year, batches, *, continuous=False, max_chars=None):
     if git(repo_dir, "symbolic-ref", "--short", "HEAD", capture=True).stdout.strip() != "main":
         raise RuntimeError("Run the backfill on the main branch")
     if git(repo_dir, "diff", "--cached", "--name-only", capture=True).stdout:
@@ -52,22 +52,27 @@ def run_batches(repo_dir, batch_limit, min_chars, only_year, batches):
     git(repo_dir, "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
     attempted = set()
     pending_review = []
+    batch_interval = 0 if continuous else BATCH_INTERVAL_SECONDS
     next_start = time.monotonic()
     total_green = 0
     completed = 0
     locked = 0
 
-    for first_batch in range(0, batches, BATCHES_PER_PUBLISH):
-        group_start = max(time.monotonic(), next_start)
+    while completed < batches:
+        publish_at = max(time.monotonic(), next_start) + PUBLISH_INTERVAL_SECONDS
         group_green = []
         group_yellow = []
         group_scanned = 0
         group_batches = 0
         exhausted = False
-        for batch in range(first_batch, min(first_batch + BATCHES_PER_PUBLISH, batches)):
-            wait_until(next_start)
-            next_start = time.monotonic() + BATCH_INTERVAL_SECONDS
-            scanned, green, yellow, locked = backfill_batch(repo_dir, batch_limit, min_chars, only_year, attempted)
+        for batch in range(completed, batches):
+            wait_until(min(next_start, publish_at))
+            if group_batches and time.monotonic() >= publish_at:
+                break
+            next_start = time.monotonic() + batch_interval
+            scanned, green, yellow, locked = backfill_batch(
+                repo_dir, batch_limit, min_chars, only_year, attempted, max_chars=max_chars
+            )
             print(f"Batch {batch + 1}/{batches}: scanned={scanned}, green={len(green)}, yellow={len(yellow)}", flush=True)
             exhausted = scanned < batch_limit
             if scanned:
@@ -78,8 +83,9 @@ def run_batches(repo_dir, batch_limit, min_chars, only_year, batches):
             if exhausted:
                 break
 
-        if batches > 1 and group_batches:
-            wait_until(group_start + BATCHES_PER_PUBLISH * BATCH_INTERVAL_SECONDS)
+        finished = exhausted or completed + group_batches == batches
+        if batches > 1 and group_batches and (not continuous or not finished):
+            wait_until(publish_at)
         pending_review.extend(group_yellow)
         if group_batches or completed == 0:
             publish_group(repo_dir, pending_review, group_green, group_yellow, group_batches, group_scanned)
@@ -98,16 +104,23 @@ def main():
     parser.add_argument("--repo-dir", type=Path, default=Path("."))
     parser.add_argument("--limit", type=int, default=80)
     parser.add_argument("--min-chars", type=int, default=2)
+    parser.add_argument("--max-chars", type=int, default=0, help="Upper character-count limit. Zero has no upper limit.")
     parser.add_argument("--only-year", type=str.lower, choices=("false", "true"), default="false")
     parser.add_argument("--batches", type=int, default=1)
+    parser.add_argument("--continuous", type=str.lower, choices=("false", "true"), default="false")
     args = parser.parse_args()
     if args.limit <= 0:
         parser.error("--limit must be positive")
     if args.min_chars < 0:
         parser.error("--min-chars must be non-negative")
+    if args.max_chars and args.max_chars < args.min_chars:
+        parser.error("--max-chars must be zero or at least --min-chars")
     if not 1 <= args.batches <= MAX_BATCHES:
         parser.error(f"--batches must be between 1 and {MAX_BATCHES}")
-    run_batches(args.repo_dir.resolve(), args.limit, args.min_chars, args.only_year == "true", args.batches)
+    run_batches(
+        args.repo_dir.resolve(), args.limit, args.min_chars, args.only_year == "true", args.batches,
+        continuous=args.continuous == "true", max_chars=args.max_chars or None,
+    )
 
 
 if __name__ == "__main__":
