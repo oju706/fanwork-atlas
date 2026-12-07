@@ -100,8 +100,8 @@
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "sha256": "207b6f8e5057c66132bf6422d37750e8c715e99d5fe70cc7a50830a07d0e250a",
-    "bytes": 108714,
+    "sha256": "81d38ad769c22669e99c4d178ca8a5d034d9ebd8013c9910615c09833abfab40",
+    "bytes": 108696,
     "count": 148694,
     "matchedCount": 145510,
     "updatedAt": "2026-12-07",
