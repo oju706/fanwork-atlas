@@ -117,7 +117,7 @@ def main():
     updated_at = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     metadata = {
         "updatedAt": updated_at,
-        "updateCadenceDays": 14,
+        "updateCadenceDays": 1,
         "source": f"Danbooru Live API ({updated_at})",
         "count": len(posts),
         "matchedCount": sum(count > 0 for count in posts),
