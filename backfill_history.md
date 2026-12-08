@@ -1,5 +1,33 @@
 # 自动回填透明日志
 
+### 2026-12-08 00:49 UTC 作品元数据回填（绿灯 19 部，黄灯 7 部）
+
+本次汇总 1 批，共扫描 80 部作品。
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 29 | rhythm_tengoku | Rhythm Tengoku | 2006 | green_wiki_jp_bangumi | https://bgm.tv/subject/949 |
+| 15 | legendz | Legendz → **LEGENDZ 苏生龙王传说** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/10382 |
+| 13 | ne~pon?_x_rai_pon! | 热蓬×来蓬！ | 2007 | green_wiki_jp_vndb | https://vndb.org/v590 |
+| 12 | yurudorashiru | Yurudorashiru | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/161785 |
+| 10 | doki_doki_pretty_league | Doki Doki Pretty League | 1997 | green_wiki_jp_bangumi | https://bgm.tv/subject/206234 |
+| 10 | strider_(game) | Strider | 1989 | green_wiki_jp_bangumi | https://bgm.tv/subject/79608 |
+| 10 | tenmei_no_conquista | 天命征服 | 2020 | green_wiki_jp_vndb | https://vndb.org/v27691 |
+| 10 | oide_yo_mahou_shoujo_mura | 欢迎来到魔法少女村 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/544082 |
+| 9 | choujikuu_seiki_orguss | Choujikuu Seiki Orguss | 1983 | green_wiki_jp_bangumi | https://bgm.tv/subject/37167 |
+| 7 | kaerunyo_panyon | Kaerunyo Panyon | 1997 | green_wiki_jp_vndb | https://vndb.org/v1841 |
+| 7 | the_god_of_death | 死神企划 | 2005 | green_wiki_vndb_id | https://vndb.org/v2352 |
+| 7 | goddess_kiss | Goddess Kiss | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/698394 |
+| 7 | sakura_ignoramus | Sakura Ignoramus | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/422274 |
+| 7 | shin'en_no_labyrinthos | Shin'en No Labyrinthos | 2022 | green_wiki_jp_vndb | https://vndb.org/v34418 |
+| 7 | abyss_horizon | Abyss Horizon | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/259237 |
+| 7 | predator_(series) | Predator | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/641471 |
+| 7 | toushinden | Toushinden | 1996 | green_wiki_jp_bangumi | https://bgm.tv/subject/82900 |
+| 7 | isekai_juurin_inbina_doukutsu_no_sono_oku_de | 异世界蹂躏：淫靡洞窟的深处 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/361987 |
+| 7 | custom_robo | Custom Robo | 1999 | green_wiki_jp_bangumi | https://bgm.tv/subject/330405 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-07 11:27 UTC 作品元数据回填（绿灯 368 部，黄灯 156 部）
 
 本次汇总 12 批，共扫描 1,346 部作品。
