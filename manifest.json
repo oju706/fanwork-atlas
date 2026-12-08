@@ -1,26 +1,23 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.08-v5.24.0",
-  "updatedAt": "2026-12-07T19:06:11Z",
-  "count": 169478,
-  "outfitsCount": 68610,
+  "version": "2026.12.08-v5.34.0",
+  "updatedAt": "2026-12-08T01:54:38Z",
+  "count": 190095,
+  "outfitsCount": 78975,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
   "meta": {
     "file": "shards/meta.json.gz",
-    "bytes": 1071759,
-    "sha256": "da22db682c82e87157f706a348c7c88056d81de935dca2f90738f448758a16c1",
-    "workCount": 15290
+    "bytes": 1071295,
+    "sha256": "e0a124bbf850d815aba1d69def3f378044d0946b87d964b4494c6d9068696633",
+    "workCount": 15059
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "bytes": 114475,
-    "sha256": "91887337eeaa03454b260de7959825b91bc6ac410eacedfc0a3a342eb1f36562",
-    "count": 169478,
-    "matchedCount": 166044,
-    "updatedAt": "2026-12-08",
-    "updateCadenceDays": 1,
-    "source": "Danbooru Live API (2026-12-08)"
+    "bytes": 114197,
+    "sha256": "0eb79b40557bb011a07be01d1f3bb62efcdd5b20e42e7ea349114e08946da44a",
+    "count": 190095,
+    "matchedCount": 187083
   },
   "charShards": [
     {
@@ -28,64 +25,64 @@
       "file": "shards/chars_00.json.gz",
       "start": 0,
       "count": 25000,
-      "bytes": 2248267,
-      "sha256": "857a86a1f7c8c31d25955bab5f35394d21e0801db67b3643df2221f31c4b1153"
+      "bytes": 2248264,
+      "sha256": "f8b35e14d08d1b386e059809c49856fbfc2746007673bee1e013f39d3967c919"
     },
     {
       "id": "chars_01",
       "file": "shards/chars_01.json.gz",
       "start": 25000,
       "count": 25000,
-      "bytes": 2298529,
-      "sha256": "8095e47d4e4c9526c136dde7e7c4376667bccc8c579d371cdbfcb32f242c529d"
+      "bytes": 2298496,
+      "sha256": "4775dc64e9c76ff7da14dd932c6c413db3b25b7c04f765c1a72e4dfbbe0507b6"
     },
     {
       "id": "chars_02",
       "file": "shards/chars_02.json.gz",
       "start": 50000,
       "count": 25000,
-      "bytes": 2713877,
-      "sha256": "835179b868bc972c5c90cb4967aa8904b2f1d32c47e0839010805bbe98676f84"
+      "bytes": 2713591,
+      "sha256": "0f8b6438b8b1817e414676f0c19c4ffd377aa2633a6cc4e05c11bb0cc3f0f081"
     },
     {
       "id": "chars_03",
       "file": "shards/chars_03.json.gz",
       "start": 75000,
       "count": 25000,
-      "bytes": 1224530,
-      "sha256": "7c9381e603cfcbcab9396f8a9dadce5564cddbb4c6a21d7f544d1ce9e8d35c42"
+      "bytes": 1224513,
+      "sha256": "60691c3a36ef77f24e0802ec127b32975a82a98f52fc761849ddaa3f4e0ec77a"
     },
     {
       "id": "chars_04",
       "file": "shards/chars_04.json.gz",
       "start": 100000,
       "count": 17500,
-      "bytes": 1911462,
-      "sha256": "d59c3c3578af212522b70fc34ebd9b78690ceb2a23bfc0de441e4361019432ca"
+      "bytes": 1896733,
+      "sha256": "fc1782b325e04e7ba01ee441d2c073ef60091febfb5261efd602371d72d3ff22"
     },
     {
       "id": "chars_05",
       "file": "shards/chars_05.json.gz",
       "start": 117500,
       "count": 25000,
-      "bytes": 2658515,
-      "sha256": "4adf7a83c83944c42f0786b4a315a79d7bb7a705fc3788b8f15dacf876a506cf"
+      "bytes": 2658306,
+      "sha256": "821e96de6613922356a1a990f80bb680ab816226c1685cdb6085d458dca656e1"
     },
     {
       "id": "chars_06",
       "file": "shards/chars_06.json.gz",
       "start": 142500,
       "count": 25000,
-      "bytes": 2843770,
-      "sha256": "62996e0b0aa5ea804e4b1ad8666d68c32aa983a18bf3a95bc71ca2ad0467ad3f"
+      "bytes": 2844189,
+      "sha256": "927d3eba434dc3392e6395adb0af5cf75fa4598ce755745a28e43b8e54374ad0"
     },
     {
       "id": "chars_07",
       "file": "shards/chars_07.json.gz",
       "start": 167500,
-      "count": 1978,
-      "bytes": 234464,
-      "sha256": "976220be4fe42bc16a88774e58f13f095017c11d8b79a5718cf8e1c66d6ee267"
+      "count": 22595,
+      "bytes": 2171383,
+      "sha256": "01dfb55d35ba1dddd08eba424706ae493c1daed3d605c0683af201b7aec0db0a"
     }
   ],
   "outfitShards": [
@@ -94,32 +91,32 @@
       "file": "shards/outfits_00.json.gz",
       "start": 0,
       "count": 20000,
-      "sha256": "e9ef0b9e1d43154f3178fff104a1ccb607b23c1f5995fb917da63b1b52343bd0",
-      "bytes": 1816699
+      "sha256": "2d5476adbb602993fc7593314988d00ae064279a953745f3ec96d8f326f25f9d",
+      "bytes": 1817632
     },
     {
       "id": "outfits_01",
       "file": "shards/outfits_01.json.gz",
       "start": 20000,
       "count": 20000,
-      "sha256": "4726887c31632ecba0273afb0f2c81718f3771a5a6c8f398bdf5b2bdb28c8ef4",
-      "bytes": 1135294
+      "sha256": "72eeaf950671d2e8dd19e863d11deb96386b2df3b69bf7b1fea09665a110b025",
+      "bytes": 1129104
     },
     {
       "id": "outfits_02",
       "file": "shards/outfits_02.json.gz",
       "start": 40000,
       "count": 20000,
-      "bytes": 1079264,
-      "sha256": "ebf12c0eb111d91ff424ea7c6edef7afa16df244571e5746526b2077b87c1d2c"
+      "bytes": 1080140,
+      "sha256": "8c6cdd4da558544766ce70e47cdb4979b4df1cfff27d6a5272fc8d368b87d391"
     },
     {
       "id": "outfits_03",
       "file": "shards/outfits_03.json.gz",
       "start": 60000,
-      "count": 8610,
-      "bytes": 652723,
-      "sha256": "ee2e06f9b6aa1e64e9d7e1ce5e9b474b71728ed54f3fa316f287bdb5b0acee4a"
+      "count": 18975,
+      "bytes": 1501641,
+      "sha256": "bb22067a2e673691742e453956b62a56385345064d7ba6fc741d79e18326dd96"
     }
   ],
   "patches": []
