@@ -4,6 +4,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '0 3 * * *'
+    # 11:37 Asia/Shanghai, retry if the 11:00 refresh did not publish today's data.
+    - cron: '37 3 * * *'
+    # Temporary scheduling check on December 8 at 15:17 Asia/Shanghai.
+    - cron: '17 7 8 12 *'
 
 permissions:
   contents: write
@@ -28,10 +32,41 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Check if today's live Danbooru counts were published
+        id: daily
+        if: github.event_name == 'schedule'
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          import json
+          import os
+
+          from scripts.refresh_posts_stats import MANIFEST_PATH, read_previous_posts
+
+          today = datetime.now(timezone.utc).date().isoformat()
+          manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+          stats = manifest.get("postsStats")
+          published = (
+              isinstance(stats, dict)
+              and stats.get("updatedAt") == today
+              and stats.get("source") == f"Danbooru Live API ({today})"
+              and read_previous_posts(manifest) is not None
+          )
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"published={str(published).lower()}\n")
+          if published:
+              message = f"Today's live Danbooru counts are already published ({today} UTC)."
+              print(message)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+                  summary.write(message + "\n")
+          PY
+
       - name: Fetch Danbooru post counts and write summary
+        if: steps.daily.outputs.published != 'true'
         run: python3 -u scripts/refresh_posts_stats.py
 
       - name: Commit and push if updated
+        if: steps.daily.outputs.published != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
