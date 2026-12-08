@@ -1,5 +1,29 @@
 # 每日热度刷新透明日志
 
+### 2026-12-08 14:01 UTC 每日 Danbooru 热度同步
+
+匹配 187,083 → **186,461** / 190,095，变动 4,256 条，耗时 391.4 秒。
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 羽山和穗 | haneyama_kazuho | 4 → 310 | +306 |
+| 罗西 | rossi_(arknights) | 2,536 → 2,647 | +111 |
+| 凯伦（海绵宝宝） | karen_(spongebob) | 8 → 83 | +75 |
+| 提尔锋 | tyrfing_(zenless_zone_zero) | 2 → 64 | +62 |
+| 濑乃亚里沙 | seno_arisa | 6 → 64 | +58 |
+| 火贝勇者 | fire_shell_hero_(daikaijuu_monogatari) | 1 → 30 | +29 |
+| 失控奏手一弦 | unhinged_izuru_(kanade_izuru) | 8 → 35 | +27 |
+| 早乙女妮娜（2.0服装） | nina_saotome_(nina_2.0) | 6 → 33 | +27 |
+| 泰德霍恩 | tedhaun | 3 → 30 | +27 |
+| 老师（蔚蓝档案） | sensei_(blue_archive) | 42,680 → 42,706 | +26 |
+| 行商浪人冯·瓦兰修斯 | rogue_trader_von_valancius | 5 → 30 | +25 |
+| 上原定代 | uehara_sadayo | 4 → 29 | +25 |
+| 达拉万 | dallawan_(xxl) | 12 → 36 | +24 |
+| 访客F（Mii） | guest_f_(mii) | 8 → 32 | +24 |
+| 蜂蜜包 | honeybun_(rosedoodle) | 6 → 30 | +24 |
+
 ### 2026-12-08 07:05 UTC 每日 Danbooru 热度同步
 
 匹配 166,466 → **166,044** / 169,478，变动 9,982 条，耗时 412.0 秒。
