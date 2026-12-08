@@ -1,5 +1,288 @@
 # 自动回填透明日志
 
+### 2026-12-08 02:44 UTC 作品元数据回填（绿灯 274 部，黄灯 238 部）
+
+本次汇总 20 批，共扫描 1,600 部作品。
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 1 | the_nutcracker | 胡桃夹子 | 1979 | green_wiki_jp_bangumi | https://bgm.tv/subject/449001 |
+| 1 | cinderella_(fairy_tale) | 灰姑娘 | 2012 | green_wiki_jp_bangumi | https://bgm.tv/subject/40393 |
+| 1 | mayoineko_o_tomeyou | 留住迷途的猫 | 2016 | green_wiki_jp_vndb | https://vndb.org/v18929 |
+| 1 | momotarou | 桃太郎 | 1918 | green_wiki_jp_bangumi | https://bgm.tv/subject/258921 |
+| 1 | reijuu_no_acolyte_lufia | 隶兽的侍僧露菲亚 | 2026 | green_wiki_jp_vndb | https://vndb.org/v61334 |
+| 1 | book_of_genesis | 创世记 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/386545 |
+| 1 | soushisouai_lolita_no_seikatsu | 相思相爱萝莉的生活 | 2016 | green_wiki_vndb_id | https://vndb.org/v19771 |
+| 1 | hakoiri_musume | 深闺千金 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/158179 |
+| 1 | saikyou_tenshi_to_baito_senshi | 最强天使与打工战士 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/415064 |
+| 1 | mamonomusume_to_no_seikatsu_~ramia_no_baai~ | 与魔物娘的生活：拉米亚篇 | 2010 | green_wiki_jp_vndb | https://vndb.org/v3389 |
+| 1 | kitsune_no_oyome-chan | 狐狸新娘 | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/190414 |
+| 1 | lingeries_(ramune_games) | 内衣物语 | 2024 | green_wiki_vndb_id | https://vndb.org/v50148 |
+| 1 | bakappuru_supplement | 笨蛋情侣补充剂 | 2025 | green_wiki_jp_vndb | https://vndb.org/v52031 |
+| 1 | juusha-chan_to_yaya_zannen_na_yuusha_no_hanashi | 随从酱与略显遗憾的勇者的故事 | 2011 | green_wiki_jp_vndb | https://vndb.org/v11787 |
+| 1 | moonlight_~omoide_no_hajimari~ | 月光 ～回忆的开始～ | 2000 | green_wiki_jp_vndb | https://vndb.org/v1556 |
+| 1 | koukan_nikki | 交换日记 | 2004 | green_wiki_jp_vndb | https://vndb.org/v14785 |
+| 1 | koeru_otoge-san | 超越音游桑 | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/421620 |
+| 1 | sagara-san'chi_no_etsuraku_life | 相良家的悦乐生活 | 2003 | green_wiki_jp_vndb | https://vndb.org/v46 |
+| 1 | miya-chan_no_kyuuin_life! | 美弥酱的吸引生活！ | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/501084 |
+| 1 | rental_shop_de_oneesan_wo_rental_suru_hanashi | 在租赁店租借大姐姐的故事 | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/275873 |
+| 1 | roshutsu-kei_mahou_shoujo | 露出系魔法少女 | 2014 | green_wiki_jp_vndb | https://vndb.org/v15684 |
+| 1 | anata_to_mita_sakura | 与你共赏的樱花 | 2004 | green_wiki_jp_vndb | https://vndb.org/v2052 |
+| 1 | pakomane_-_watashi_kyou_kara_meimon_yakyuu-bu_no_seishori_gakari_ni_narimasu... | 帕可经理～我今天起成为名门棒球部的性处理负责人～ | 2017 | green_wiki_vndb_id | https://vndb.org/v20938 |
+| 1 | gachimuchi_de_dosukebe_na_kateikyoushi_no_oniisan_to_sugosu_natsu | 与健壮淫荡的家庭教师大哥哥共度的夏天 | 2022 | green_wiki_jp_vndb | https://vndb.org/v39001 |
+| 1 | onegai_nugashite | 拜托请脱掉 | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/295701 |
+| 1 | someone_hertz | Someone Hertz 企划 | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/582276 |
+| 1 | majo_puri_~anata_no_seieki_zenbu_shiboritotte_agechau!~ | 魔女布丁 | 2010 | green_wiki_jp_vndb | https://vndb.org/v3482 |
+| 1 | konchuu_kansatsu | 昆虫观察 | 2012 | green_wiki_vndb_id | https://vndb.org/v10294 |
+| 1 | irodori_koukou_gasshoubu_yori | 来自彩高校合唱部 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/373268 |
+| 1 | sazanami_no_shoujo-tachi | 涟漪的少女们 | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/453825 |
+| 1 | fantasista_(arcade) | 梦幻球星街机版 | 2000 | green_wiki_jp_bangumi | https://bgm.tv/subject/64455 |
+| 1 | osomatsu-san_the_movie | Osomatsu-San The Movie → **电影的阿松** | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/257740 |
+| 1 | yuzumori-san | Yuzumori-San → **柚子森桑** | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/188111 |
+| 1 | escalation | Escalation | 1995 | green_wiki_vndb_id | https://vndb.org/v10875 |
+| 1 | nes_open_tournament_golf | Nes Open Tournament Golf → **马里奥高尔夫公开赛** | 1991 | green_wiki_jp_bangumi | https://bgm.tv/subject/115637 |
+| 1 | dragon_ball_super_super_hero | Dragon Ball Super Super Hero → **龙珠超 超级英雄** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/335502 |
+| 1 | tadashii_kozukuri_wo_shiranu_miraijin_no_rondo | Tadashii Kozukuri Wo Shiranu Miraijin No Rondo | 2009 | green_wiki_vndb_id | https://vndb.org/v2852 |
+| 1 | kirby_mass_attack | Kirby Mass Attack → **集合！卡比** | 2011 | green_wiki_jp_bangumi | https://bgm.tv/subject/18302 |
+| 1 | nekojiru_udon | Nekojiru Udon → **猫汤** | 2001 | green_wiki_jp_bangumi | https://bgm.tv/subject/4028 |
+| 1 | slayers_try | Slayers Try → **秀逗魔导士TRY** | 1997 | green_wiki_jp_bangumi | https://bgm.tv/subject/2097 |
+| 1 | heart_catch_izumi-chan | Heart Catch Izumi-Chan → **猎艳小子** | 1983 | green_wiki_jp_bangumi | https://bgm.tv/subject/342266 |
+| 1 | seifuku_kanojo_2 | Seifuku Kanojo 2 | 2025 | green_wiki_vndb_id | https://vndb.org/v52715 |
+| 1 | sonic_runners | Sonic Runners → **索尼克 狂奔** | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/719518 |
+| 1 | sonic_and_the_secret_rings | Sonic And The Secret Rings → **索尼克与秘密指环** | 2007 | green_wiki_jp_bangumi | https://bgm.tv/subject/224696 |
+| 1 | man'in_densha | Man'in Densha | 2003 | green_wiki_jp_vndb | https://vndb.org/v6095 |
+| 1 | starship_troopers | Starship Troopers → **星船伞兵** | 1988 | green_wiki_jp_bangumi | https://bgm.tv/subject/37275 |
+| 1 | seiken_no_faeries | 圣剑的妖精们 | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/1810 |
+| 1 | the_exit_8 | The Exit 8 → **8号出口** | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/463831 |
+| 1 | kirby's_return_to_dream_land_deluxe | Kirby's Return To Dream Land Deluxe → **星之卡比 Wii 豪华版** | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/401226 |
+| 1 | replica_datte_koi_wo_suru | Replica Datte Koi Wo Suru | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/409971 |
+| 1 | puss_in_boots_(fairy_tale) | Puss In Boots → **长靴猫剑客** | 1969 | green_wiki_jp_bangumi | https://bgm.tv/subject/28021 |
+| 1 | haikei_(vocaloid) | 敬启（VOCALOID） | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/585016 |
+| 1 | akazukin_darkside | Akazukin Darkside → **黑暗小红帽** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/155706 |
+| 1 | rookie_(vocaloid) | Rookie | 2011 | green_wiki_jp_bangumi | https://bgm.tv/subject/307250 |
+| 1 | tokyo_lover | Tokyo Lover | 2005 | green_wiki_jp_vndb | https://vndb.org/v40832 |
+| 1 | digimon_world_re:digitize_decode | Digimon World Re:Digitize Decode → **数码宝贝世界 复原 解码** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/76819 |
+| 1 | the_unlimited:_hyoubu_kyousuke | The Unlimited: Hyoubu Kyousuke → **THE UNLIMITED 兵部京介** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/52484 |
+| 1 | pokemon_conquest | Pokemon Conquest → **精灵宝可梦+信长的野望** | 2012 | green_wiki_jp_bangumi | https://bgm.tv/subject/28816 |
+| 1 | urashima_tarou_(fairy_tale) | 浦岛太郎 | 1931 | green_wiki_jp_bangumi | https://bgm.tv/subject/113635 |
+| 1 | seaman | Seaman → **人面鱼** | 1999 | green_wiki_jp_bangumi | https://bgm.tv/subject/215581 |
+| 1 | donkey_kong_jr._(game) | Donkey Kong Jr. → **大金刚2** | 1982 | green_wiki_jp_bangumi | https://bgm.tv/subject/187229 |
+| 1 | boku_no_chikyuu_o_mamotte | Boku No Chikyuu O Mamotte → **地球守护灵** | 1993 | green_wiki_jp_bangumi | https://bgm.tv/subject/35761 |
+| 1 | amaemi-longing_for_you- | Amaemi-Longing For You- → **绘缘蜜恋-longing for you-** | 2022 | green_wiki_vndb_id | https://vndb.org/v32183 |
+| 1 | mizuzokusei_no_mahoutsukai | Mizuzokusei No Mahoutsukai → **水属性的魔法师** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/351311 |
+| 1 | uchuu_kyoudai | Uchuu Kyoudai | 2012 | green_wiki_jp_bangumi | https://bgm.tv/subject/28533 |
+| 1 | animal_yokochou | Animal Yokochou → **动物横町** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/10181 |
+| 1 | momose_akira_no_hatsukoi_hatan_chuu. | Momose Akira No Hatsukoi Hatan Chuu. → **百濑玲的初恋破裂中。** | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/506840 |
+| 1 | yuusha_no_kuse_ni_namaiki_da | Yuusha No Kuse Ni Namaiki Da → **勇者别嚣张** | 2007 | green_wiki_jp_bangumi | https://bgm.tv/subject/1572 |
+| 1 | metroid_prime_1 | Metroid Prime 1 → **密特罗德 究极** | 2002 | green_wiki_jp_bangumi | https://bgm.tv/subject/108490 |
+| 1 | unnatural_(series) | Unnatural → **非自然死亡** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/225581 |
+| 1 | sex_underworld_e_youkoso! | Sex Underworld E Youkoso! | 2021 | green_wiki_jp_vndb | https://vndb.org/v29936 |
+| 1 | genome_(manga) | Genome | 1998 | green_wiki_jp_bangumi | https://bgm.tv/subject/397936 |
+| 1 | makai_senki_disgaea_2 | Makai Senki Disgaea 2 | 2006 | green_wiki_jp_bangumi | https://bgm.tv/subject/8746 |
+| 1 | super_paper_mario | Super Paper Mario → **超级纸片马里奥** | 2007 | green_wiki_jp_bangumi | https://bgm.tv/subject/225 |
+| 1 | mega_man_x8 | Mega Man X8 → **洛克人X8** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/57016 |
+| 1 | otorimonogatari | Otorimonogatari → **囮物语** | 2011 | green_wiki_jp_bangumi | https://bgm.tv/subject/18759 |
+| 1 | honoo_no_haramase_oppai_ero_appli_gakuen | Honoo No Haramase Oppai Ero Appli Gakuen | 2016 | green_wiki_jp_vndb | https://vndb.org/v19345 |
+| 1 | silent_hill_1 | Silent Hill 1 | 1999 | green_wiki_jp_bangumi | https://bgm.tv/subject/3771 |
+| 1 | uuultra_c | Uuultra C | 2020 | green_wiki_jp_vndb | https://vndb.org/v23393 |
+| 1 | puyopuyo_fever | Puyopuyo Fever → **噗哟噗哟狂热** | 2003 | green_wiki_jp_bangumi | https://bgm.tv/subject/79675 |
+| 1 | shin_megami_tensei:_if... | Shin Megami Tensei: If... | 1994 | green_wiki_jp_bangumi | https://bgm.tv/subject/3989 |
+| 1 | toshishita_kanojo | 年下女友 | 2021 | green_wiki_vndb_id | https://vndb.org/v30215 |
+| 1 | houchou-san_no_uwasa | 菜刀小姐的传闻 | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/220580 |
+| 1 | hantsu_x_trash | Hantsu X Trash → **青春水球社** | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/144551 |
+| 1 | actraiser_renaissance | Actraiser Renaissance → **蕾莎出击：文艺复兴** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/350843 |
+| 1 | gaman_ga_dekinai_doutei_aniki_to_sunao_ni_narenai_hankou_imouto | 忍不住的童贞哥哥与不坦率的叛逆妹妹 | 2022 | green_wiki_jp_vndb | https://vndb.org/v30458 |
+| 1 | mega_man_battle_network_2 | Mega Man Battle Network 2 | 2002 | green_wiki_jp_bangumi | https://bgm.tv/subject/45283 |
+| 1 | kaitei_gunkan | Kaitei Gunkan → **海底军舰** | 1963 | green_wiki_jp_bangumi | https://bgm.tv/subject/372590 |
+| 1 | hapiel | Hapiel → **哈批艾尔** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/313367 |
+| 1 | space_harrier | Space Harrier → **太空哈里** | 1985 | green_wiki_jp_bangumi | https://bgm.tv/subject/79594 |
+| 1 | android_wa_keiken_ninzuu_ni_hairimasu_ka?? | Android Wa Keiken Ninzuu Ni Hairimasu Ka?? → **机器人能算入经验人数吗？** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/342888 |
+| 1 | nailong | Nailong → **奶龙** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/423350 |
+| 1 | oh_yes!_kasshoku_bitch_hitozuma_no_seiyoku_kaishou | 褐色人妻的性欲解消 | 2017 | green_wiki_jp_vndb | https://vndb.org/v21970 |
+| 1 | zero_shiki | Zero Shiki | 1997 | green_wiki_jp_vndb | https://vndb.org/v1826 |
+| 1 | mario_kart_8 | Mario Kart 8 → **马力欧卡丁车8** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/75640 |
+| 1 | josou_shinwa | Josou Shinwa → **女装神话** | 2020 | green_wiki_vndb_id | https://vndb.org/v27736 |
+| 1 | nintendo_badge_arcade | Nintendo Badge Arcade → **徽章收集中心** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/120206 |
+| 1 | asari-chan | Asari-Chan → **大口妹** | 1982 | green_wiki_jp_bangumi | https://bgm.tv/subject/53745 |
+| 1 | nettaigyo_wa_yuki_ni_kogareru | Nettaigyo Wa Yuki Ni Kogareru → **思慕雪的热带鱼** | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/218127 |
+| 1 | kimika-san_no_sweets_match | 君香小姐的甜点匹配 | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/193424 |
+| 1 | zenbu_kimi_no_sei | Zenbu Kimi No Sei → **都是性别惹的祸** | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/305729 |
+| 1 | the_ultraman_(manga) | The Ultraman | 1978 | green_wiki_jp_bangumi | https://bgm.tv/subject/292008 |
+| 1 | metroid_fusion | Metroid Fusion → **密特罗德 融合** | 2003 | green_wiki_jp_bangumi | https://bgm.tv/subject/725 |
+| 1 | atelier_ryza_3 | Atelier Ryza 3 → **莱莎的炼金工房3 ～终结之炼金术士与秘密钥匙～** | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/401192 |
+| 1 | imouto_wa_kanojo_ni_dekinai_no_ni | 虽然妹妹不能成为女朋友 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/374943 |
+| 1 | tutorial_summer | 教程之夏 | 2005 | green_wiki_vndb_id | https://vndb.org/v4615 |
+| 1 | yuina_no_ama_ama_zen_koutei | 结衣菜的甜甜全肯定 | 2020 | green_wiki_jp_vndb | https://vndb.org/v45680 |
+| 1 | balloon_fight | Balloon Fight → **气球大战** | 1985 | green_wiki_jp_bangumi | https://bgm.tv/subject/59894 |
+| 1 | boku_no_natsuyasumi | Boku No Natsuyasumi | 2000 | green_wiki_jp_bangumi | https://bgm.tv/subject/20762 |
+| 1 | super_mario_maker | Super Mario Maker → **超级马力欧创作家** | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/105779 |
+| 1 | saigo_ni_hitotsu_dake_onegai_shite_mo_yoroshii_deshou_ka | Saigo Ni Hitotsu Dake Onegai Shite Mo Yoroshii Deshou Ka | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/256968 |
+| 1 | ecchi_na_bunny-san_wa_kirai?_2 | Ecchi Na Bunny-San Wa Kirai? 2 | 2002 | green_wiki_jp_vndb | https://vndb.org/v134 |
+| 1 | fruit_punch_(love_live!) | Fruit Punch | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/572150 |
+| 1 | motokano_to_no_jirettai_gisou_kekkon | Motokano To No Jirettai Gisou Kekkon → **与前女友令人焦灼不已的伪装结婚** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/327097 |
+| 1 | arisou_de_nasa_sou | 似有若无 | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/168239 |
+| 1 | kuroyuri_no_yakata | 黑百合之馆 | 2004 | green_wiki_vndb_id | https://vndb.org/v4294 |
+| 1 | sonic_cd | Sonic Cd → **索尼克CD** | 1993 | green_wiki_jp_bangumi | https://bgm.tv/subject/83224 |
+| 1 | sonic_r | Sonic R | 1998 | green_wiki_jp_bangumi | https://bgm.tv/subject/73751 |
+| 1 | mario_vs._donkey_kong | Mario Vs. Donkey Kong → **马里奥对大金刚** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/72976 |
+| 1 | mario_golf_(nintendo_64) | Mario Golf → **马里奥高尔夫64** | 1999 | green_wiki_jp_bangumi | https://bgm.tv/subject/115638 |
+| 1 | atelier_resleriana:_the_red_alchemist_&amp;_the_white_guardian | Atelier Resleriana: The Red Alchemist &amp; The White Guardian → **红色的炼金术士和白色的守护者 ~蕾斯莱莉娅娜的炼金工房** | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/515527 |
+| 1 | sengoku_blade | Sengoku Blade | 1996 | green_wiki_jp_bangumi | https://bgm.tv/subject/613637 |
+| 1 | kamen_rider_revice_(series) | Kamen Rider Revice | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/343491 |
+| 1 | tsuki_hagi_nightmare | 月剥噩梦 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/219619 |
+| 1 | koibito_ijou_no_koto_wo_kanojo_janai_kimi_to | Koibito Ijou No Koto Wo Kanojo Janai Kimi To | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/402872 |
+| 1 | goetia_shock | 所罗门冲击 | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/497316 |
+| 1 | dechau! | 要出了哟 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/224455 |
+| 1 | heartful_maman | Heartful Maman | 2017 | green_wiki_jp_vndb | https://vndb.org/v20161 |
+| 1 | inochi_no_tabekata | Inochi No Tabekata → **生命的吃法** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/397403 |
+| 1 | digimon_world_x | Digimon World X → **数码兽世界X** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/167841 |
+| 1 | fantasia_(disney) | Fantasia | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/184233 |
+| 1 | gekkou_kamen_(series) | Gekkou Kamen → **月光假面** | 1958 | green_wiki_jp_bangumi | https://bgm.tv/subject/386307 |
+| 1 | super_robot_wars_4 | Super Robot Wars 4 → **第4次超级机器人大战** | 1995 | green_wiki_jp_bangumi | https://bgm.tv/subject/261047 |
+| 1 | sushi_gaki | 寿司小鬼 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/545557 |
+| 1 | boku_dake_no_hokenshitsu | Boku Dake No Hokenshitsu | 2009 | green_wiki_jp_vndb | https://vndb.org/v2029 |
+| 1 | majo_wa_mangetsu_ni_saku | Majo Wa Mangetsu Ni Saku → **魔女盛开于满月之下** | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/421923 |
+| 1 | dragon_quest_monsters_2 | Dragon Quest Monsters 2 | 2001 | green_wiki_jp_bangumi | https://bgm.tv/subject/368214 |
+| 1 | same_to_ikiru_nanokakan | Same To Ikiru Nanokakan → **与鲨鱼共度的七日间** | 2022 | green_wiki_vndb_id | https://vndb.org/v37716 |
+| 1 | toudou-kun_chi_no_maid_shota | 藤堂君家的女仆正太 | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/467389 |
+| 1 | yat_anshin_uchuu_ryokou | Yat Anshin Uchuu Ryokou | 1996 | green_wiki_jp_bangumi | https://bgm.tv/subject/197883 |
+| 1 | elf_hime_nina | Elf Hime Nina | 2008 | green_wiki_vndb_id | https://vndb.org/v1503 |
+| 1 | utsuranain_desu | Utsuranain Desu → **灵灵总总拍不到** | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/484596 |
+| 1 | legends_of_talia:_arcadia | Legends Of Talia: Arcadia → **塔里亚传说:阿卡迪亚** | 2017 | green_dual_consensus | https://vndb.org/v22009 + https://bgm.tv/subject/301614 |
+| 1 | gamecenter_cx | Gamecenter Cx → **游戏中心CX** | 2003 | green_wiki_jp_bangumi | https://bgm.tv/subject/295105 |
+| 1 | yoshi's_island_ds | Yoshi's Island Ds → **耀西岛DS** | 2006 | green_wiki_jp_bangumi | https://bgm.tv/subject/144374 |
+| 1 | hatarakimono | Hatarakimono → **工作的人们** | 1995 | green_wiki_jp_bangumi | https://bgm.tv/subject/341222 |
+| 1 | yoru_wa_neko_to_issho | Yoru Wa Neko To Issho → **关于养猫我一直是新手** | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/329987 |
+| 1 | ishoujo | Ishoujo → **I少女** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/97128 |
+| 1 | yu-gi-oh!_r | Yu-Gi-Oh! R → **游戏王R** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/45796 |
+| 1 | kurenai_no_buta | Kurenai No Buta | 1992 | green_wiki_jp_bangumi | https://bgm.tv/subject/307 |
+| 1 | suika_game | Suika Game → **西瓜游戏** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/456388 |
+| 1 | pokemon:_magikarp_jump | Pokemon: Magikarp Jump → **跳跃吧！鲤鱼王** | 2017 | green_wiki_jp_bangumi | https://bgm.tv/subject/209578 |
+| 1 | makai_senki_disgaea_3 | Makai Senki Disgaea 3 | 2008 | green_wiki_jp_bangumi | https://bgm.tv/subject/2249 |
+| 1 | jigokusei_remina | Jigokusei Remina → **地狱星** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/112 |
+| 1 | fortune_quest | Fortune Quest → **寻宝探险记** | 1989 | green_wiki_jp_bangumi | https://bgm.tv/subject/230240 |
+| 1 | yuuutsu-kun_to_succubus-san | Yuuutsu-Kun To Succubus-San → **忧郁君与魅魔少女** | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/269203 |
+| 1 | idol_revolution | 偶像革命 | 2008 | green_wiki_jp_vndb | https://vndb.org/v1031 |
+| 1 | james_cameron's_avatar | James Cameron's Avatar | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/106721 |
+| 1 | super_robot_wars_30 | Super Robot Wars 30 → **超级机器人大战30** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/339178 |
+| 1 | pikmin_3 | Pikmin 3 → **皮克敏3** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/41522 |
+| 1 | legend_of_mortal | Legend Of Mortal → **活侠传** | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/385177 |
+| 1 | yunohana | 汤之花企划 | 2005 | green_wiki_vndb_id | https://vndb.org/v16 |
+| 1 | ookami_hime_monogatari | 狼姬物语 | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/416309 |
+| 1 | na_tian_wo_bangjia_le_yi_zhi_luoli | 那天我绑架了一只萝莉 | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/377330 |
+| 1 | pokemon:_jirachi:_wish_maker | Pokemon: Jirachi: Wish Maker | 2003 | green_wiki_jp_bangumi | https://bgm.tv/subject/651988 |
+| 1 | cleopatra_ga_yattekita!? | 克娄巴特拉来了！？ | 2016 | green_wiki_jp_vndb | https://vndb.org/v20285 |
+| 1 | strobe_light_(vocaloid) | Strobe Light → **闪光灯** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/170814 |
+| 1 | shadow_the_hedgehog_(game) | Shadow The Hedgehog → **刺猬夏特** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/716291 |
+| 1 | healin'_good_precure:_yume_no_machi_de_kyun!_tto_gogo!_daihenshin!! | Healin' Good Precure: Yume No Machi De Kyun! Tto Gogo! Daihenshin!! → **电影 Healin' Good ♥ 光之美少女 梦想的小镇心动不已！GoGo！大变身！！** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/321196 |
+| 1 | clock_tower_(series) | Clock Tower | 1995 | green_wiki_jp_bangumi | https://bgm.tv/subject/22328 |
+| 1 | magne_robo_gakeen | Magne Robo Gakeen → **无敌龙卷风** | 1976 | green_wiki_jp_bangumi | https://bgm.tv/subject/37218 |
+| 1 | gowappaa_5_godam | Gowappaa 5 Godam → **太空小五义** | 1976 | green_wiki_jp_bangumi | https://bgm.tv/subject/37292 |
+| 1 | isekai_yururi_kikou:_kosodate_shinagara_boukensha_shimasu | Isekai Yururi Kikou: Kosodate Shinagara Boukensha Shimasu | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/253755 |
+| 1 | otome_kaijuu_carameliser | Otome Kaijuu Carameliser → **少女怪兽焦糖味** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/241896 |
+| 1 | murasakiiro_no_qualia | Murasakiiro No Qualia → **紫色的Qualia** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/11628 |
+| 1 | sanzensekai_no_raisner | 三千世界的莱斯纳 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/218958 |
+| 1 | dungeon_ni_hisomu_yandere_na_kanojo_ni_ore_wa_nando_mo_korosareru | Dungeon Ni Hisomu Yandere Na Kanojo Ni Ore Wa Nando Mo Korosareru → **我被潜伏在地下城的有病女人杀死无数次** | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/425202 |
+| 1 | hitoner | Hitoner | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/643309 |
+| 1 | meguridokoro | 巡礼之处 | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/514597 |
+| 1 | honoo_no_haramase_oppai_nyuu_doukyuusei | Honoo No Haramase Oppai Nyuu Doukyuusei | 2012 | green_wiki_jp_vndb | https://vndb.org/v11133 |
+| 1 | mama_wa_shougaku_yonensei | Mama Wa Shougaku Yonensei → **妈妈是小学四年生** | 1992 | green_wiki_jp_bangumi | https://bgm.tv/subject/76637 |
+| 1 | marine_corps_yumi | Marine Corps Yumi → **陆战少女小弓** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/97279 |
+| 1 | blue_note | Blue Note | 2007 | green_wiki_vndb_id | https://vndb.org/v1342 |
+| 1 | torakapu! | Torakapu! | 2002 | green_wiki_jp_bangumi | https://bgm.tv/subject/407181 |
+| 1 | ryuu_ga_gotoku_kenzan | Ryuu Ga Gotoku Kenzan → **如龙 见参!** | 2008 | green_wiki_jp_bangumi | https://bgm.tv/subject/36875 |
+| 1 | kuse_tsuyo_kanojo_wa_toko_ni_izanau | Kuse Tsuyo Kanojo Wa Toko Ni Izanau | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/492978 |
+| 1 | rhythm_tengoku_the_best+ | Rhythm Tengoku The Best+ → **节奏天国 精选+** | 2015 | green_wiki_jp_bangumi | https://bgm.tv/subject/138435 |
+| 1 | captain_toad:_treasure_tracker | Captain Toad: Treasure Tracker → **向前进！奇诺比奥队长** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/105788 |
+| 1 | haha_ranman | Haha Ranman → **母烂漫** | 2019 | green_wiki_jp_vndb | https://vndb.org/v25144 |
+| 1 | ryuu_to_sairei | 龙与祭礼 | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/306893 |
+| 1 | r15+_ja_dame_desu_ka? | R15+ Ja Dame Desu Ka? → **15禁太过火吗？** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/377581 |
+| 1 | dead_zone | Dead Zone | 1986 | green_wiki_jp_vndb | https://vndb.org/v4657 |
+| 1 | devil_world | Devil World → **恶魔世界** | 1984 | green_wiki_jp_bangumi | https://bgm.tv/subject/114511 |
+| 1 | hana_no_miyako! | Hana No Miyako! → **花之都古** | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/70440 |
+| 1 | imouto_ni_fianse_o_yuzure_to_iwa_remashita | Imouto Ni Fianse O Yuzure To Iwa Remashita | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/298792 |
+| 1 | the_metamorphosis | The Metamorphosis | 2020 | green_dual_consensus | https://vndb.org/v28074 + https://bgm.tv/subject/555914 |
+| 1 | ruri_no_kasane_~imouto_monogatari~ | 琉璃之重～妹妹物语～ | 2017 | green_wiki_vndb_id | https://vndb.org/v21145 |
+| 1 | tokonatsu_shimai_sand | Tokonatsu Shimai Sand | 2014 | green_wiki_jp_vndb | https://vndb.org/v14392 |
+| 1 | tamagotchi_uchuu_ichi_happy_na_monogatari!? | Tamagotchi Uchuu Ichi Happy Na Monogatari!? | 2008 | green_wiki_jp_bangumi | https://bgm.tv/subject/84049 |
+| 1 | ima_made_ichido_mo_onna_atsukaisareta_koto_ga_nai_jokishi_wo_onna_atsukai_suru | Ima Made Ichido Mo Onna Atsukaisareta Koto Ga Nai Jokishi Wo Onna Atsukai Suru → **女汉子骑士也想谈恋爱!** | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/242826 |
+| 1 | thermae_romae | Thermae Romae → **罗马浴场** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/10167 |
+| 1 | juniper's_knot | Juniper's Knot → **茱尼帕之结** | 2012 | green_dual_consensus | https://vndb.org/v9986 + https://bgm.tv/subject/93483 |
+| 1 | terror_of_mechagodzilla | Terror Of Mechagodzilla → **机械哥斯拉的逆袭** | 1975 | green_wiki_jp_bangumi | https://bgm.tv/subject/333401 |
+| 1 | katsute_mahou_shoujo_to_aku_wa_tekitai_shiteita | Katsute Mahou Shoujo To Aku Wa Tekitai Shiteita → **魔法少女与恶曾是敌人。** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/116513 |
+| 1 | norakuro | Norakuro → **野良黑** | 1970 | green_wiki_jp_bangumi | https://bgm.tv/subject/139499 |
+| 1 | hidamari | Hidamari | 2006 | green_wiki_vndb_id | https://vndb.org/v345 |
+| 1 | ganbare!!_robocon | Ganbare!! Robocon → **加油啊!!小露宝** | 1974 | green_wiki_jp_bangumi | https://bgm.tv/subject/271618 |
+| 1 | mama_ni_aitai | Mama Ni Aitai → **好想去见妈妈** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/244457 |
+| 1 | mutou_to_satou | 武藤与佐藤 | 2019 | green_wiki_jp_bangumi | https://bgm.tv/subject/266342 |
+| 1 | ninpuu_sentai_hurricanger | Ninpuu Sentai Hurricanger → **忍风战队破里剑者** | 2002 | green_wiki_jp_bangumi | https://bgm.tv/subject/37869 |
+| 1 | xevious | Xevious → **铁板阵** | 1983 | green_wiki_jp_bangumi | https://bgm.tv/subject/79634 |
+| 1 | otaku_no_tonari_wa_elf_desu_ka? | Otaku No Tonari Wa Elf Desu Ka? → **死宅的隔壁住着精灵？** | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/290344 |
+| 1 | hadaka_apron_gakuen | Hadaka Apron Gakuen | 2004 | green_wiki_jp_vndb | https://vndb.org/v2721 |
+| 1 | ayako_(manga) | Ayako → **奇子** | 1981 | green_wiki_jp_bangumi | https://bgm.tv/subject/74654 |
+| 1 | gekitou!_crush_gear_turbo | Gekitou! Crush Gear Turbo | 2001 | green_wiki_jp_bangumi | https://bgm.tv/subject/32247 |
+| 1 | dai-kaijuu_battle_ultra_ginga_densetsu_the_movie | Dai-Kaijuu Battle Ultra Ginga Densetsu The Movie → **大怪兽格斗 奥特银河传说 THE MOVIE** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/4769 |
+| 1 | asobi_juku | Asobi Juku | 2002 | green_wiki_jp_vndb | https://vndb.org/v3122 |
+| 1 | rasenkaidan | 螺旋怪谈 | 2006 | green_wiki_vndb_id | https://vndb.org/v7046 |
+| 1 | yu-gi-oh!_ocg_structures | Yu-Gi-Oh! Ocg Structures → **游戏王OCG构筑** | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/338122 |
+| 1 | hatarakanai_saibou | Hatarakanai Saibou → **不工作细胞** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/220841 |
+| 1 | otome_game_no_heroine_de_saikyou_survival | Otome Game No Heroine De Saikyou Survival → **身为女性向游戏的女主角挑战最强生存剧** | 2021 | green_wiki_jp_bangumi | https://bgm.tv/subject/372294 |
+| 1 | pokemon_firered_and_leafgreen | Pokemon Firered And Leafgreen → **精灵宝可梦 叶绿** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/701 |
+| 1 | koukoku_no_shugosha | Koukoku No Shugosha → **皇国的守护者** | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/70718 |
+| 1 | kenran_butou_sai | Kenran Butou Sai | 2005 | green_wiki_jp_bangumi | https://bgm.tv/subject/190479 |
+| 1 | interview_with_the_vampire | Interview With The Vampire → **夜访吸血鬼** | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/404563 |
+| 1 | getter_robo_(classic) | Getter Robo | 1974 | green_wiki_jp_bangumi | https://bgm.tv/subject/10405 |
+| 1 | umibe_no_etranger | Umibe No Etranger → **海边的异邦人** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/119789 |
+| 1 | shoujo_jiten | Shoujo Jiten → **少女辞典** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/249349 |
+| 1 | daimaju_gekitou:_hagane_no_oni | Daimaju Gekitou: Hagane No Oni → **大魔兽激斗 钢之鬼** | 1987 | green_wiki_jp_bangumi | https://bgm.tv/subject/37386 |
+| 1 | sousei_mahou_no_saigensha | Sousei Mahou No Saigensha | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/374464 |
+| 1 | as_you_like | 随心所欲 | 2005 | green_wiki_vndb_id | https://vndb.org/v1599 |
+| 1 | tsuraneko | 连猫 | 2023 | green_wiki_jp_bangumi | https://bgm.tv/subject/363172 |
+| 1 | in_love_with_an_idiot | 爱上笨蛋 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/555457 |
+| 1 | little_red_hood | Little Red Hood | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/142847 |
+| 1 | majin_bone | Majin Bone → **魔神之骨** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/91135 |
+| 1 | kakute_yoake_no_daybreaker | Kakute Yoake No Daybreaker | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/126878 |
+| 1 | donkey_kong_64 | Donkey Kong 64 → **大金刚64** | 1999 | green_wiki_jp_bangumi | https://bgm.tv/subject/250090 |
+| 1 | metal_gear_solid:_peace_walker | Metal Gear Solid: Peace Walker | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/102827 |
+| 1 | godzilla_vs._spacegodzilla | Godzilla Vs. Spacegodzilla → **哥斯拉vs太空哥斯拉** | 1994 | green_wiki_jp_bangumi | https://bgm.tv/subject/333354 |
+| 1 | golden_time | Golden Time → **青春紀行** | 2010 | green_wiki_jp_bangumi | https://bgm.tv/subject/14690 |
+| 1 | dragon_ball_super_broly | Dragon Ball Super Broly → **龙珠超 布罗利** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/240287 |
+| 1 | kao_ni_denai_kashiwada-san_to_kao_ni_deru_oota-kun | Kao Ni Denai Kashiwada-San To Kao Ni Deru Oota-Kun → **无口的柏田小姐与元气的太田君** | 2018 | green_wiki_jp_bangumi | https://bgm.tv/subject/252454 |
+| 1 | butasan | Butasan | 2010 | green_dual_consensus | https://vndb.org/v71034 + https://bgm.tv/subject/309961 |
+| 1 | girls_zombie_party | Girls Zombie Party → **少女丧尸盛宴** | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/492228 |
+| 1 | magical_witch_concerto | Magical Witch Concerto | 2009 | green_wiki_jp_vndb | https://vndb.org/v1895 |
+| 1 | shiawase_na_ohimesama | Shiawase Na Ohimesama | 2008 | green_wiki_vndb_id | https://vndb.org/v1570 |
+| 1 | angel_type | Angel Type | 2005 | green_wiki_vndb_id | https://vndb.org/v162 |
+| 1 | the_ring | The Ring | 1998 | green_wiki_jp_bangumi | https://bgm.tv/subject/33466 |
+| 1 | kimi_no_tame_nara_shineru | Kimi No Tame Nara Shineru → **为你而死** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/68291 |
+| 1 | sukui_no_serenade | Sukui No Serenade | 2015 | green_wiki_jp_vndb | https://vndb.org/v16895 |
+| 1 | tenkiame | 太阳雨 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/186307 |
+| 1 | nazo_no_murasame-jou | Nazo No Murasame-Jou → **谜之村雨城** | 1986 | green_wiki_jp_bangumi | https://bgm.tv/subject/286583 |
+| 1 | ultraman_ginga_s | Ultraman Ginga S → **银河奥特曼S** | 2014 | green_wiki_jp_bangumi | https://bgm.tv/subject/108462 |
+| 1 | satougashi_no_dangan_wa_uchinukenai | Satougashi No Dangan Wa Uchinukenai → **糖果子弹** | 2004 | green_wiki_jp_bangumi | https://bgm.tv/subject/4171 |
+| 1 | uzanee!! | 真烦人 | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/313716 |
+| 1 | macross_m3 | Macross M3 → **超时空要塞M3** | 2001 | green_wiki_jp_bangumi | https://bgm.tv/subject/181727 |
+| 1 | kawaisugi_crisis | Kawaisugi Crisis → **可爱过头大危机** | 2020 | green_wiki_jp_bangumi | https://bgm.tv/subject/335594 |
+| 1 | joy_mech_fight | Joy Mech Fight → **快乐机器人格斗** | 1993 | green_wiki_jp_bangumi | https://bgm.tv/subject/260655 |
+| 1 | roku-chou_nen_to_ichiya_monogatari_(vocaloid) | Roku-Chou Nen To Ichiya Monogatari | 2013 | green_wiki_jp_bangumi | https://bgm.tv/subject/84603 |
+| 1 | digimon_world_2 | Digimon World 2 → **数码兽世界2** | 2000 | green_wiki_jp_bangumi | https://bgm.tv/subject/167839 |
+| 1 | princess_lover | Princess Lover → **公主恋人！** | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/1757 |
+| 1 | parts_no_pa | Parts no Pa企划 | 2009 | green_wiki_jp_bangumi | https://bgm.tv/subject/168989 |
+| 1 | leo_to_mikazuki | Leo To Mikazuki | 2022 | green_wiki_jp_bangumi | https://bgm.tv/subject/395367 |
+| 1 | majou_densetsu | Majou Densetsu → **魔城传说** | 1986 | green_wiki_jp_bangumi | https://bgm.tv/subject/645251 |
+| 1 | shinra-bansho_(circle) | Shinra-Bansho | 2016 | green_wiki_jp_bangumi | https://bgm.tv/subject/182107 |
+| 1 | sonic_battle | Sonic Battle → **索尼克 战斗** | 2003 | green_wiki_jp_bangumi | https://bgm.tv/subject/736 |
+| 1 | the_behemoth_bridegroom | 巨兽新郎 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/557352 |
+| 1 | obocchama-kun | Obocchama-Kun → **天才少爷** | 1989 | green_wiki_jp_bangumi | https://bgm.tv/subject/155836 |
+| 1 | tokusou_kihei_dorvack | Tokusou Kihei Dorvack → **特装机兵多尔巴克** | 1983 | green_wiki_jp_bangumi | https://bgm.tv/subject/37233 |
+| 1 | door_door | Door Door → **门门冒险** | 1985 | green_wiki_jp_bangumi | https://bgm.tv/subject/457339 |
+| 1 | hanjuku_hero | Hanjuku Hero | 1988 | green_wiki_jp_bangumi | https://bgm.tv/subject/301417 |
+| 1 | nageki_no_bourei_wa_intaishitai | Nageki No Bourei Wa Intaishitai | 2024 | green_wiki_jp_bangumi | https://bgm.tv/subject/481410 |
+| 1 | vampirdzhija_vjedogonia | Vampirdzhija Vjedogonia | 2001 | green_wiki_jp_bangumi | https://bgm.tv/subject/18757 |
+| 1 | zoku_hitou_meguri | Zoku Hitou Meguri | 2007 | green_wiki_jp_vndb | https://vndb.org/v4403 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-08 01:24 UTC 作品元数据回填（绿灯 280 部，黄灯 113 部）
 
 本次汇总 12 批，共扫描 919 部作品。
