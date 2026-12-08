@@ -6,8 +6,6 @@ on:
     - cron: '0 3 * * *'
     # 11:37 Asia/Shanghai, retry if the 11:00 refresh did not publish today's data.
     - cron: '37 3 * * *'
-    # Temporary scheduling check on December 8 at 15:17 Asia/Shanghai.
-    - cron: '17 7 8 12 *'
 
 permissions:
   contents: write
