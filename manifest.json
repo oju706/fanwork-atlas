@@ -1,11 +1,24 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.07-v5.15.0",
-  "updatedAt": "2026-12-07T10:10:25Z",
-  "count": 148694,
-  "outfitsCount": 57945,
+  "version": "2026.12.08-v5.24.0",
+  "updatedAt": "2026-12-07T19:06:11Z",
+  "count": 169478,
+  "outfitsCount": 68610,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
+  "meta": {
+    "file": "shards/meta.json.gz",
+    "bytes": 1069763,
+    "sha256": "966cdf97d59f9ef6c709bc9c7d649f3223523f9c0b176cd0a5991609a0e18b07",
+    "workCount": 15290
+  },
+  "postsStats": {
+    "file": "shards/posts_stats.json.gz",
+    "bytes": 107105,
+    "sha256": "9646c754a89258b5e3e270ec689b0b4856939c69706f1f64aa0933978d069cbd",
+    "count": 169478,
+    "matchedCount": 166466
+  },
   "charShards": [
     {
       "id": "chars_00",
@@ -59,9 +72,17 @@
       "id": "chars_06",
       "file": "shards/chars_06.json.gz",
       "start": 142500,
-      "count": 6194,
-      "bytes": 557726,
-      "sha256": "5fb95668c0a9e24cfb078719dd91955fd446332dae9a8f374cd7e23ab4cbe4da"
+      "count": 25000,
+      "bytes": 2843770,
+      "sha256": "62996e0b0aa5ea804e4b1ad8666d68c32aa983a18bf3a95bc71ca2ad0467ad3f"
+    },
+    {
+      "id": "chars_07",
+      "file": "shards/chars_07.json.gz",
+      "start": 167500,
+      "count": 1978,
+      "bytes": 234464,
+      "sha256": "976220be4fe42bc16a88774e58f13f095017c11d8b79a5718cf8e1c66d6ee267"
     }
   ],
   "outfitShards": [
@@ -85,27 +106,18 @@
       "id": "outfits_02",
       "file": "shards/outfits_02.json.gz",
       "start": 40000,
-      "count": 17945,
-      "sha256": "fb9551c7c03d91a4a332c87e2a5f2bf400535731a3c63c48bebae45fa0907960",
-      "bytes": 974965
+      "count": 20000,
+      "bytes": 1079264,
+      "sha256": "ebf12c0eb111d91ff424ea7c6edef7afa16df244571e5746526b2077b87c1d2c"
+    },
+    {
+      "id": "outfits_03",
+      "file": "shards/outfits_03.json.gz",
+      "start": 60000,
+      "count": 8610,
+      "bytes": 652723,
+      "sha256": "ee2e06f9b6aa1e64e9d7e1ce5e9b474b71728ed54f3fa316f287bdb5b0acee4a"
     }
   ],
-  "patches": [],
-  "variantNotesCount": 1934,
-  "meta": {
-    "file": "shards/meta.json.gz",
-    "sha256": "2cd87f81d6fbf5b770513be9e3ce3fdf49c98464e7a83a18cfb059760983c1d0",
-    "bytes": 1070494,
-    "workCount": 15288
-  },
-  "postsStats": {
-    "file": "shards/posts_stats.json.gz",
-    "sha256": "81d38ad769c22669e99c4d178ca8a5d034d9ebd8013c9910615c09833abfab40",
-    "bytes": 108696,
-    "count": 148694,
-    "matchedCount": 145510,
-    "updatedAt": "2026-12-07",
-    "updateCadenceDays": 1,
-    "source": "Danbooru Live API (2026-12-07)"
-  }
+  "patches": []
 }
