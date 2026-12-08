@@ -1,15 +1,15 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.08-v5.34.0",
-  "updatedAt": "2026-12-08T01:54:38Z",
+  "version": "2026.12.08-v5.35.0",
+  "updatedAt": "2026-12-08T14:05:00Z",
   "count": 190095,
   "outfitsCount": 78975,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
   "meta": {
     "file": "shards/meta.json.gz",
-    "bytes": 1071295,
-    "sha256": "e0a124bbf850d815aba1d69def3f378044d0946b87d964b4494c6d9068696633",
+    "bytes": 1111802,
+    "sha256": "ba313c30757af1a91c6411c6837d05c99dfce98f0fbbaaa09e458eaaf12a7dd7",
     "workCount": 15059
   },
   "postsStats": {
