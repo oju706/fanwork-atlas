@@ -1,5 +1,41 @@
 # 每日热度刷新透明日志
 
+### 2026-12-10 17:48 UTC 每日 Danbooru 热度同步
+
+匹配 208,322 → **207,551** / 211,875，变动 6,282 条，耗时 425.7 秒。
+
+**从 0 补齐热度（共 7 条，展示前 15）**
+
+| 角色名 | Danbooru Tag | 最新帖数 |
+| :--- | :--- | ---: |
+| 曙（kancolle） | akebono_(kancolle) | 7,030 |
+| 克里斯汀小姐（miss.christine） | miss.christine_(arknights) | 334 |
+| 游里 | yuri_(yu-gi-oh!) | 204 |
+| 游斗 | yuto_(yu-gi-oh!) | 195 |
+| 游吾 | yugo_(yu-gi-oh!) | 180 |
+| 西尔维娅 | sylvia_(fate) | 6 |
+| 罗克珊狼 | roxanne_wolf_(fnaf) | 1 |
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| Femme Soule | femme_soule | 821 → 945 | +124 |
+| 初音未来（PJSK） | hatsune_miku | 150,848 → 150,933 | +85 |
+| 乙骨忧太（okkotsu yuta） | okkotsu_yuta | 1,105 → 1,190 | +85 |
+| 栀子椿 | kuchinashi_tsubaki | 1 → 79 | +78 |
+| 闪焰王牌 | cinderace | 1,565 → 1,642 | +77 |
+| 艾尔妲·挽昼 | eldreda_sunbringer | 1,645 → 1,719 | +74 |
+| 五条悟（Gojo Satoru） | gojo_satoru | 6,834 → 6,898 | +64 |
+| 林德薇恩·挽昼 | lindverne_sunbringer | 1,192 → 1,255 | +63 |
+| 伏黑惠 | fushiguro_megumi | 3,800 → 3,860 | +60 |
+| 乔鲁诺·乔巴纳 | giorno_giovanna | 4,497 → 4,556 | +59 |
+| 德蕾琪娜·挽昼 | dracaene_sunbringer | 1,624 → 1,680 | +56 |
+| 布鲁诺·布加拉提 | bruno_bucciarati | 1,933 → 1,988 | +55 |
+| 琴平凪 | kotohira_nagi | 659 → 713 | +54 |
+| 八田圆 | hatta_madori | 2 → 55 | +53 |
+| 暖暖 | nikki_(nikki) | 6,442 → 6,484 | +42 |
+
 ### 2026-12-09 16:01 UTC 每日 Danbooru 热度同步
 
 匹配 **186,461** / 190,095，耗时 399.7 秒。
