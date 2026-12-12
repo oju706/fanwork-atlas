@@ -1,5 +1,35 @@
 # 每日热度刷新透明日志
 
+### 2026-12-12 17:49 UTC 每日 Danbooru 热度同步
+
+匹配 228,637 → **227,582** / 232,182，变动 8,857 条，耗时 396.6 秒。
+
+**从 0 补齐热度（共 1 条，展示前 15）**
+
+| 角色名 | Danbooru Tag | 最新帖数 |
+| :--- | :--- | ---: |
+| 花式 | fancy | 1 |
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 西罗科 | sirocco_(fire_emblem) | 2 → 196 | +194 |
+| Femme Soule | femme_soule | 1,156 → 1,326 | +170 |
+| 贝贝(二形态) | charlotte_(second_form)_(madoka_magica) | 22 → 149 | +127 |
+| 赤音凛 | akane_rin_(nte) | 11 → 122 | +111 |
+| 初音未来（PJSK） | hatsune_miku | 150,989 → 151,097 | +108 |
+| 皮特露 | peter_(fire_emblem) | 4 → 111 | +107 |
+| 布克卡尔 | buccar_(fire_emblem) | 8 → 87 | +79 |
+| 斯皮基(女仆) | speaki_(maid)_(trickcal) | 3 → 68 | +65 |
+| 莫巴伊 | mobai_(petit_planet) | 6 → 69 | +63 |
+| 雾雨魔理沙 | kirisame_marisa | 90,015 → 90,071 | +56 |
+| 古明地恋 | komeiji_koishi | 46,954 → 47,007 | +53 |
+| 芙兰朵露·斯卡蕾特 | flandre_scarlet | 64,998 → 65,048 | +50 |
+| 说书人 | the_storyteller_(zenless_zone_zero) | 16 → 65 | +49 |
+| 博丽灵梦 | hakurei_reimu | 104,112 → 104,160 | +48 |
+| 古明地觉 | komeiji_satori | 31,899 → 31,946 | +47 |
+
 ### 2026-12-11 19:05 UTC 每日 Danbooru 热度同步
 
 匹配 207,551 → **207,551** / 211,875，变动 4,029 条，耗时 413.3 秒。
