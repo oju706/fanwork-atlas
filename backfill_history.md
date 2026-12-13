@@ -1,5 +1,19 @@
 # 自动回填透明日志
 
+### 2026-12-13 18:45 UTC 作品元数据回填（绿灯 5 部，黄灯 10 部）
+
+本次汇总 1 批，共扫描 80 部作品。
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 29 | dot_abyss | 像素深渊 | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/641370 |
+| 15 | si_land | 思岛 | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/621442 |
+| 10 | kimi_no_negai_ga_kanau_made | 直到你的愿望实现 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/555333 |
+| 10 | yuri_yuri | 百合百合短篇集 | 2012 | green_wiki_jp_bangumi | https://bgm.tv/subject/81129 |
+| 9 | isekai_dungeon_master_onsen_dungeon_wo_tsukuru | 异世界迷宫主建造温泉迷宫 | 2025 | green_wiki_jp_bangumi | https://bgm.tv/subject/565630 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-08 02:44 UTC 作品元数据回填（绿灯 274 部，黄灯 238 部）
 
 本次汇总 20 批，共扫描 1,600 部作品。

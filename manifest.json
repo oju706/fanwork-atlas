@@ -8,8 +8,8 @@
   "shardOutfitSize": 20000,
   "meta": {
     "file": "shards/meta.json.gz",
-    "bytes": 1203900,
-    "sha256": "68ce26b5607ebb981929809a17b36e64556a43cae3914a1d3232acca56561ebd",
+    "bytes": 1203907,
+    "sha256": "914df98e89e1d53b050251792e5c519612adcfce70c88e13e3b40e99f94a6ddf",
     "workCount": 16266
   },
   "postsStats": {
