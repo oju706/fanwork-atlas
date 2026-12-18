@@ -28,8 +28,8 @@
       "file": "shards/chars_00.json.gz",
       "start": 0,
       "count": 25000,
-      "bytes": 2240050,
-      "sha256": "19f160880e0a97b6b693bf8ffa062f2753b6c8718a69bc1cb2791f47834268fc"
+      "bytes": 2240060,
+      "sha256": "a98cd27123ebd1e7663ed98b383f8ede2b99b677f723a4edbb99419e51b561ce"
     },
     {
       "id": "chars_01",
@@ -44,80 +44,80 @@
       "file": "shards/chars_02.json.gz",
       "start": 50000,
       "count": 25000,
-      "bytes": 2728443,
-      "sha256": "a4c0b9095a59dbb551e0ae2c68196495f71f04079b3f1acea05a6f5ffbac96fe"
+      "bytes": 2728450,
+      "sha256": "52c07343e303bc4ef82f08671bad7f25bed99095eebc6bdbd28cd569f5ff50dc"
     },
     {
       "id": "chars_03",
       "file": "shards/chars_03.json.gz",
       "start": 75000,
       "count": 25000,
-      "bytes": 1228069,
-      "sha256": "2b079f22bf8e186eb5a9b6d6a85a7bba2e7e610f0e59b76ed8cb425c5ef5c921"
+      "bytes": 1227991,
+      "sha256": "7b42f81431e9c2ff93066ee29a557018ef4eeb1843a5a0f6fc1e36dad7d169e2"
     },
     {
       "id": "chars_04",
       "file": "shards/chars_04.json.gz",
       "start": 100000,
       "count": 25000,
-      "bytes": 2707374,
-      "sha256": "5391f655c39e32860951a786095bdc9a7dd59b739e22f9f124d55fad293bec83"
+      "bytes": 2707386,
+      "sha256": "532fed0a927a998bdb1d1648d08d108fadd1ef542fae7cb8104b4d826e0e3cf1"
     },
     {
       "id": "chars_05",
       "file": "shards/chars_05.json.gz",
       "start": 125000,
       "count": 25000,
-      "bytes": 2554606,
-      "sha256": "2a709cd70262190edc0b2441024288b1b3ae6a9efa9380152e545312dc1c3fbd"
+      "bytes": 2554607,
+      "sha256": "48254fe7d11953d479213aa7ef6abd4235655a6b1047cb8c2f73a84f0fb71f84"
     },
     {
       "id": "chars_06",
       "file": "shards/chars_06.json.gz",
       "start": 150000,
       "count": 25000,
-      "bytes": 2999953,
-      "sha256": "c3523cc57ec5d90a7055d18ce4ad41a825bfa083b0f1ccdc7c0928022696baf6"
+      "bytes": 2999986,
+      "sha256": "f83cc34ef8e3f2434b1fa1ad3cd2592208f540fe55e73d560b307c5026304122"
     },
     {
       "id": "chars_07",
       "file": "shards/chars_07.json.gz",
       "start": 175000,
       "count": 25000,
-      "bytes": 2271699,
-      "sha256": "4d67e4ca16d5bc6e4fd910a04bb87d7d75d4656acba8f784051152ec70a955cb"
+      "bytes": 2276190,
+      "sha256": "838ae875e1d0dd04ce92e8cb9c10e9d8989564c0853a39bf59b9ddeead6ccb13"
     },
     {
       "id": "chars_08",
       "file": "shards/chars_08.json.gz",
       "start": 200000,
       "count": 25000,
-      "bytes": 2051562,
-      "sha256": "b0dc1edaafb2dc70e416b02fa357252ebb764578888f90fb8b9cc2f6e195fbbb"
+      "bytes": 2058635,
+      "sha256": "e2408a9b8a0c81d8bb6123ca7f3bb93745d9cfe95cfce179eec5a3688c0e828b"
     },
     {
       "id": "chars_09",
       "file": "shards/chars_09.json.gz",
       "start": 225000,
       "count": 25000,
-      "bytes": 1915008,
-      "sha256": "2e53649c7b88e864713218431e0730736282c44617f9ba5809769533bd6e768a"
+      "bytes": 1930790,
+      "sha256": "9c2a11671a514ef999a9c5fd46ed38a94aef9c8966fb0bf055cb227ced7bafe1"
     },
     {
       "id": "chars_10",
       "file": "shards/chars_10.json.gz",
       "start": 250000,
       "count": 25000,
-      "bytes": 1842731,
-      "sha256": "995dd0685d7ecbe1e2df4d473a1abcfd469bd96df57c3c3af070c2c4e44a9377"
+      "bytes": 1850056,
+      "sha256": "5df7ec05d62616c00c87723d3fb0bdbce1c74ee95f39ef4f238d1d0a16fd5d34"
     },
     {
       "id": "chars_11",
       "file": "shards/chars_11.json.gz",
       "start": 275000,
       "count": 7679,
-      "bytes": 841351,
-      "sha256": "86b80ddea8a2eb85e44daa29f7e1cadfbbacef84e0754d055ccd59b7db12e780"
+      "bytes": 844122,
+      "sha256": "5f38ec164bf5ea0f0403f1ddc180ab80704d504e8cba3eedc89490ccabae492e"
     }
   ],
   "outfitShards": [
