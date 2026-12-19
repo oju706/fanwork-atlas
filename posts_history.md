@@ -1,5 +1,49 @@
 # 每日热度刷新透明日志
 
+### 2026-12-19 08:59 UTC 每日 Danbooru 热度同步
+
+匹配 281,054 → **281,460** / 286,705，变动 8,405 条，耗时 398.2 秒。
+
+**从 0 补齐热度（共 2,086 条，展示前 15）**
+
+| 角色名 | Danbooru Tag | 最新帖数 |
+| :--- | :--- | ---: |
+| 薇儿丹蒂 | verdandi_(fate) | 258 |
+| 白玉吉祥物 | shiratama_(shiranami_ramune) | 223 |
+| 卡普里 | capri_(cyberpunk) | 208 |
+| 柚羽莉子（便服） | yuzuha_riko_(casual) | 191 |
+| 哈滕 | harten_(character) | 189 |
+| 日本国旗娘 | japan_(kokkimusume) | 161 |
+| 东 | azuma_(umamusume) | 131 |
+| 韩国拟人娘 | south_korea_(kokkimusume) | 125 |
+| 可爱驹姬 | cutie_koma_(fate) | 116 |
+| 角龙（monster hunter） | diablos_(monster_hunter) | 98 |
+| 粉发孩童 | pink-haired_child_(alien_stage) | 82 |
+| 冰之女皇之子 | tsaritsa's_son_(genshin_impact) | 74 |
+| 海因里希·克罗默 | heinrich_kromer_(project_moon) | 71 |
+| 灰发少女 | grey-haired_girl_(alien_stage) | 70 |
+| 大吟酿娘 | daiginjou_(futaba_channel) | 69 |
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 小门志度 | kokado_shido_(domo) | 331 → 553 | +222 |
+| 梵·醺儿 | femme_soule | 2,246 → 2,396 | +150 |
+| 齐木楠雄 | saiki_kusuo | 226 → 301 | +75 |
+| 博丽灵梦 | hakurei_reimu | 104,576 → 104,629 | +53 |
+| 月岛萤 | tsukishima_kei | 691 → 743 | +52 |
+| 山口忠 | yamaguchi_tadashi | 165 → 215 | +50 |
+| 初音未来（PJSK） | hatsune_miku | 151,530 → 151,573 | +43 |
+| 照桥心美 | teruhashi_kokomi | 103 → 143 | +40 |
+| 雾雨魔理沙 | kirisame_marisa | 90,467 → 90,505 | +38 |
+| 灰谷兰 | haitani_ran | 300 → 337 | +37 |
+| 德蕾琪娜·挽昼 | dracaene_sunbringer | 1,874 → 1,911 | +37 |
+| 强风 | win_variation_(umamusume) | 1,854 → 1,890 | +36 |
+| 艾尔妲·挽昼 | eldreda_sunbringer | 1,965 → 2,001 | +36 |
+| 老师（蔚蓝档案） | sensei_(blue_archive) | 43,006 → 43,041 | +35 |
+| 渚薰（新世纪福音战士） | nagisa_kaworu | 5,297 → 5,332 | +35 |
+
 ### 2026-12-18 09:15 UTC 每日 Danbooru 热度同步
 
 匹配 279,150 → **277,493** / 282,679，变动 31,407 条，耗时 435.8 秒。
