@@ -14,10 +14,13 @@
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "bytes": 137515,
-    "sha256": "6c6bc2fd44a8411af2826cc370f9f2f47dab1b71d528acaf47c07d0b7da02937",
+    "bytes": 140415,
+    "sha256": "6bd60b11d520d9d75b12d10441674fd80a64614515ce9e05f1b2bfd7a62c71eb",
     "count": 287890,
-    "matchedCount": 281049
+    "matchedCount": 282426,
+    "updatedAt": "2026-12-20",
+    "updateCadenceDays": 1,
+    "source": "Danbooru Live API (2026-12-20)"
   },
   "charShards": [
     {
