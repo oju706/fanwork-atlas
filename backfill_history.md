@@ -1,5 +1,17 @@
 # 自动回填透明日志
 
+### 2026-12-20 09:54 UTC 作品元数据回填（绿灯 3 部，黄灯 12 部）
+
+本次汇总 1 批，共扫描 80 部作品。
+
+| 角色数 | wtag | 原展示名 → 新展示名 | 年份 | 命中方式 | 来源 |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 6 | kotohigaoka_monogatari | 琴日丘物语 | 1995 | green_wiki_vndb_id | https://vndb.org/v8937 |
+| 6 | crymelight | 哭泣之光 | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/644568 |
+| 5 | oneesan_ha_no_ore_ga_naze_chicchai_kimi_wo_suki_ni_natta_no_ka? | 姐姐派的我为何喜欢上了娇小的你 | 2026 | green_wiki_jp_bangumi | https://bgm.tv/subject/611383 |
+
+黄灯候选记录在 `pending_meta_review.md`。
+
 ### 2026-12-13 18:45 UTC 作品元数据回填（绿灯 5 部，黄灯 10 部）
 
 本次汇总 1 批，共扫描 80 部作品。
