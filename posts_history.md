@@ -1,5 +1,35 @@
 # 每日热度刷新透明日志
 
+### 2026-12-23 09:38 UTC 每日 Danbooru 热度同步
+
+匹配 289,887 → **289,868** / 296,115，变动 5,214 条，耗时 393.7 秒。
+
+**从 0 补齐热度（共 1 条，展示前 15）**
+
+| 角色名 | Danbooru Tag | 最新帖数 |
+| :--- | :--- | ---: |
+| 希露菲叶特（sylphiette_greyrat） | sylphiette_greyrat | 1 |
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 散兵 | scaramouche_(genshin_impact) | 29,353 → 29,461 | +108 |
+| 老师（蔚蓝档案） | sensei_(blue_archive) | 43,196 → 43,299 | +103 |
+| 梵·醺儿 | femme_soule | 2,729 → 2,818 | +89 |
+| 玉犬（咒术回战） | gyokuken | 183 → 258 | +75 |
+| M200（马铃薯） | m200_(girls'_frontline) | 2,200 → 2,272 | +72 |
+| 初音未来（PJSK） | hatsune_miku | 151,812 → 151,884 | +72 |
+| 公主 | princess_(slay_the_princess) | 264 → 335 | +71 |
+| 博丽灵梦 | hakurei_reimu | 104,796 → 104,863 | +67 |
+| 荧 | lumine_(genshin_impact) | 23,087 → 23,142 | +55 |
+| 樱井美代 | miyo_(blue_archive) | 2,386 → 2,433 | +47 |
+| 雾雨魔理沙 | kirisame_marisa | 90,630 → 90,677 | +47 |
+| 流浪者 | wanderer_(genshin_impact) | 16,297 → 16,341 | +44 |
+| 威震天D16 | d-16 | 27 → 67 | +40 |
+| 阿米娅 | amiya_(arknights) | 12,948 → 12,987 | +39 |
+| 长寂 / 英雄之声 | the_hero_(slay_the_princess) | 133 → 171 | +38 |
+
 ### 2026-12-22 09:56 UTC 每日 Danbooru 热度同步
 
 匹配 292,337 → **289,887** / 296,115，变动 8,375 条，耗时 439.9 秒。
