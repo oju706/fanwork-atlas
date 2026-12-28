@@ -1,23 +1,23 @@
 {
   "format": "sharded-v1",
-  "version": "2026.12.21-v5.60.0",
-  "updatedAt": "2026-12-21T15:55:00Z",
-  "count": 296115,
+  "version": "2026.12.28-v5.61.0",
+  "updatedAt": "2026-12-28T07:18:00Z",
+  "count": 297303,
   "outfitsCount": 155375,
   "shardCharSize": 25000,
   "shardOutfitSize": 20000,
   "meta": {
     "file": "shards/meta.json.gz",
-    "bytes": 1397093,
-    "sha256": "dcbc89e9351f3bd359a0b05d29a5283eccc4b09e78c3f56bb19a6e7e80c48dfb",
-    "workCount": 19982
+    "bytes": 1396513,
+    "sha256": "bf5ff03b3490b4a5e1071cc9c3d4e9e724b2b61766d142cf00a453b7b68d5a28",
+    "workCount": 19963
   },
   "postsStats": {
     "file": "shards/posts_stats.json.gz",
-    "bytes": 144809,
-    "sha256": "3ef2ab1af011d1691fbe32d6598bdd97ca0388555520754e01e4373d7ca23388",
-    "count": 296115,
-    "matchedCount": 289812,
+    "bytes": 148667,
+    "sha256": "60e49818169e2d128cf49f51809d33756d6bff45b624e8ce38f72ca22ffb0f96",
+    "count": 297303,
+    "matchedCount": 291008,
     "updatedAt": "2026-12-27",
     "updateCadenceDays": 1,
     "source": "Danbooru Live API (2026-12-27)"
@@ -115,9 +115,9 @@
       "id": "chars_11",
       "file": "shards/chars_11.json.gz",
       "start": 275000,
-      "count": 21115,
-      "bytes": 2083427,
-      "sha256": "35ee8e50e3d83ce563ad735bf8f001329f1df526dd00dc4a830bab464ecde273"
+      "count": 22303,
+      "bytes": 2166550,
+      "sha256": "22d37d4b5b8672c61990d879802bdcc305b31304b0362fe84f69f9836f03466d"
     }
   ],
   "outfitShards": [
