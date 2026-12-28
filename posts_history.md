@@ -1,5 +1,35 @@
 # 每日热度刷新透明日志
 
+### 2026-12-28 10:55 UTC 每日 Danbooru 热度同步
+
+匹配 291,008 → **290,984** / 297,303，变动 5,399 条，耗时 395.1 秒。
+
+**从 0 补齐热度（共 1 条，展示前 15）**
+
+| 角色名 | Danbooru Tag | 最新帖数 |
+| :--- | :--- | ---: |
+| 莫德 | maud | 1 |
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 老师（蔚蓝档案） | sensei_(blue_archive) | 43,613 → 43,773 | +160 |
+| 洁世一 | isagi_yoichi | 1,671 → 1,812 | +141 |
+| 初音未来（PJSK） | hatsune_miku | 152,428 → 152,551 | +123 |
+| 梵·醺儿 | femme_soule | 3,151 → 3,261 | +110 |
+| 结城友奈 | yuuki_yuuna | 784 → 873 | +89 |
+| 帕皮卡 | papika_(flip_flappers) | 367 → 455 | +88 |
+| 高峰可可娜 | kokomine_cocona | 430 → 518 | +88 |
+| 白雪雏(初始服装) | shirayuki_hina_(1st_costume) | 36 → 124 | +88 |
+| 丸喜拓人 | maruki_takuto | 119 → 206 | +87 |
+| 阿什莉（灰姑娘） | ashley_(cinderella)_(silver_palace) | 105 → 180 | +75 |
+| 筱泽广（训练服） | shinosawa_hiro_(training) | 398 → 466 | +68 |
+| 小春（园丁） | koharu_(gardener)_(blue_archive) | 58 → 123 | +65 |
+| Key（爱丽丝人格） | kei_(blue_archive) | 9,558 → 9,621 | +63 |
+| 空崎日奈 | hina_(blue_archive) | 21,404 → 21,462 | +58 |
+| 凯 / Key（学生形态） | kei_(student)_(blue_archive) | 5,015 → 5,071 | +56 |
+
 ### 2026-12-27 09:54 UTC 每日 Danbooru 热度同步
 
 匹配 289,820 → **289,812** / 296,115，变动 4,932 条，耗时 416.6 秒。
