@@ -1,5 +1,29 @@
 # 每日热度刷新透明日志
 
+### 2026-12-31 10:16 UTC 每日 Danbooru 热度同步
+
+匹配 290,978 → **290,967** / 297,303，变动 4,870 条，耗时 430.7 秒。
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 博丽灵梦 | hakurei_reimu | 105,229 → 105,291 | +62 |
+| 老师（蔚蓝档案） | sensei_(blue_archive) | 43,876 → 43,934 | +58 |
+| 初音未来（PJSK） | hatsune_miku | 152,670 → 152,726 | +56 |
+| 雾雨魔理沙 | kirisame_marisa | 90,937 → 90,991 | +54 |
+| 梵·醺儿 | femme_soule | 3,337 → 3,385 | +48 |
+| 笑面教授（Niyaniya） | professor_niyaniya_(blue_archive) | 3,803 → 3,850 | +47 |
+| 贝雷丝 | female_byleth_(fire_emblem) | 7,691 → 7,737 | +46 |
+| 芙兰朵露·斯卡蕾特 | flandre_scarlet | 65,517 → 65,561 | +44 |
+| 但丁 | dante_(devil_may_cry) | 3,340 → 3,382 | +42 |
+| 穆宁 | munin_(silver_palace) | 531 → 573 | +42 |
+| 库罗德·冯·里刚 | claude_von_riegan | 1,970 → 2,008 | +38 |
+| 蕾蒂 | lady_(devil_may_cry) | 1,130 → 1,166 | +36 |
+| 莉莉艾 | lillie_(pokemon) | 9,714 → 9,749 | +35 |
+| 涂鸦老师（蔚蓝档案） | doodle_sensei_(blue_archive) | 24,525 → 24,560 | +35 |
+| 一花 | ichika_(1ssakawaguchi) | 433 → 468 | +35 |
+
 ### 2026-12-30 10:23 UTC 每日 Danbooru 热度同步
 
 匹配 290,982 → **290,978** / 297,303，变动 4,685 条，耗时 429.1 秒。
