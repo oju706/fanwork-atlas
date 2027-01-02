@@ -1,5 +1,29 @@
 # 每日热度刷新透明日志
 
+### 2027-01-02 09:59 UTC 每日 Danbooru 热度同步
+
+匹配 290,965 → **290,946** / 297,303，变动 4,853 条，耗时 431.2 秒。
+
+**本轮热度增长 Top 15**
+
+| 角色名 | Danbooru Tag | 旧帖数 → 新帖数 | 增量 |
+| :--- | :--- | ---: | ---: |
+| 古明地恋 | komeiji_koishi | 47,456 → 47,552 | +96 |
+| 初音未来（PJSK） | hatsune_miku | 152,782 → 152,849 | +67 |
+| 嘉然 | diana_(a-soul) | 111 → 169 | +58 |
+| 云堇 | yun_jin_(genshin_impact) | 948 → 1,000 | +52 |
+| 叶瞬光 | ye_shunguang | 2,849 → 2,894 | +45 |
+| 酒寄彩叶（超时空辉夜姬！） | sakayori_iroha | 11,926 → 11,969 | +43 |
+| Key（爱丽丝人格） | kei_(blue_archive) | 9,725 → 9,766 | +41 |
+| 奇弗利 | qifrey_(tongari_boushi_no_atelier) | 668 → 708 | +40 |
+| 叶瞬光（晨光之触） | ye_shunguang_(touch_of_dawnlight) | 523 → 563 | +40 |
+| 饕餮尤魔 | toutetsu_yuuma | 3,068 → 3,107 | +39 |
+| 散兵 | scaramouche_(genshin_impact) | 29,716 → 29,755 | +39 |
+| 小鸟游星野 | hoshino_(blue_archive) | 16,458 → 16,495 | +37 |
+| 雷电将军 | raiden_shogun | 23,048 → 23,084 | +36 |
+| 良秀 | ryoshu_(project_moon) | 4,738 → 4,773 | +35 |
+| 博丽灵梦 | hakurei_reimu | 105,391 → 105,425 | +34 |
+
 ### 2027-01-01 10:45 UTC 每日 Danbooru 热度同步
 
 匹配 290,967 → **290,965** / 297,303，变动 5,362 条，耗时 384.4 秒。
